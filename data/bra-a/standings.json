@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:44:01.325Z",
+  "updatedAt": "2026-11-28T17:24:49.485Z",
   "table": [
     {
       "pos": 1,
@@ -44,14 +44,14 @@
     {
       "pos": 3,
       "team": "cru",
-      "pts": 66,
-      "played": 36,
-      "won": 20,
+      "pts": 69,
+      "played": 37,
+      "won": 21,
       "drawn": 6,
       "lost": 10,
-      "gf": 59,
+      "gf": 60,
       "ga": 50,
-      "gd": 9,
+      "gd": 10,
       "form": [
         "W",
         "W",
@@ -65,19 +65,19 @@
       "pos": 4,
       "team": "flu",
       "pts": 63,
-      "played": 36,
+      "played": 37,
       "won": 18,
       "drawn": 9,
-      "lost": 9,
+      "lost": 10,
       "gf": 57,
-      "ga": 42,
-      "gd": 15,
+      "ga": 43,
+      "gd": 14,
       "form": [
-        "L",
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "libertadores"
     },
