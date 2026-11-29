@@ -361,7 +361,7 @@
       "red": 1
     },
     "p-espn-227241": {
-      "goals": 0,
+      "goals": 1,
       "assists": 1,
       "yellow": 2,
       "red": 1
@@ -999,7 +999,7 @@
     "p-espn-199017": {
       "goals": 0,
       "assists": 4,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0
     },
     "p-espn-201717": {
@@ -1525,7 +1525,7 @@
       "red": 0
     },
     "p-espn-199734": {
-      "goals": 4,
+      "goals": 5,
       "assists": 4,
       "yellow": 5,
       "red": 0
@@ -1717,7 +1717,7 @@
       "red": 0
     },
     "p-espn-266664": {
-      "goals": 2,
+      "goals": 3,
       "assists": 5,
       "yellow": 4,
       "red": 0
@@ -2924,7 +2924,7 @@
     },
     "p-espn-318291": {
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "yellow": 1,
       "red": 0
     },
@@ -3467,6 +3467,12 @@
       "assists": 0,
       "yellow": 0,
       "red": 0
+    },
+    "p-espn-319530": {
+      "goals": 0,
+      "assists": 0,
+      "yellow": 1,
+      "red": 0
     }
   },
   "teams": {
@@ -3549,9 +3555,9 @@
       "red": 6
     },
     "bah": {
-      "goals": 50,
-      "conceded": 46,
-      "yellow": 81,
+      "goals": 52,
+      "conceded": 47,
+      "yellow": 82,
       "red": 3
     },
     "sao": {
@@ -3579,9 +3585,9 @@
       "red": 3
     },
     "bot": {
-      "goals": 47,
-      "conceded": 58,
-      "yellow": 88,
+      "goals": 48,
+      "conceded": 60,
+      "yellow": 89,
       "red": 6
     },
     "cru": {
@@ -3591,5 +3597,5 @@
       "red": 4
     }
   },
-  "updatedAt": "2026-11-28T13:46:09.498Z"
+  "updatedAt": "2026-11-29T09:59:36.499Z"
 }

@@ -2724,7 +2724,7 @@
     "jersey": 88,
     "birthdate": "1989-12-18",
     "nationality": "BRA",
-    "apps": 22,
+    "apps": 23,
     "goals": 5,
     "debut": "2026-03-14",
     "active": true
@@ -3855,7 +3855,7 @@
     "jersey": 1,
     "birthdate": "1996-08-22",
     "nationality": "BRA",
-    "apps": 27,
+    "apps": 28,
     "goals": 0,
     "debut": "2026-01-28",
     "active": true
@@ -3881,7 +3881,7 @@
     "jersey": 33,
     "birthdate": "1995-01-24",
     "nationality": "BRA",
-    "apps": 29,
+    "apps": 30,
     "goals": 3,
     "debut": "2026-01-28",
     "active": true
@@ -3894,7 +3894,7 @@
     "jersey": 46,
     "birthdate": "1999-08-29",
     "nationality": "BRA",
-    "apps": 32,
+    "apps": 33,
     "goals": 11,
     "debut": "2026-01-28",
     "active": true
@@ -3933,7 +3933,7 @@
     "jersey": 6,
     "birthdate": "1998-06-22",
     "nationality": "BRA",
-    "apps": 31,
+    "apps": 32,
     "goals": 4,
     "debut": "2026-01-28",
     "active": true
@@ -3946,7 +3946,7 @@
     "jersey": 10,
     "birthdate": "1989-04-10",
     "nationality": "BRA",
-    "apps": 25,
+    "apps": 26,
     "goals": 0,
     "debut": "2026-01-28",
     "active": true
@@ -3972,7 +3972,7 @@
     "jersey": 16,
     "birthdate": "2000-10-02",
     "nationality": "BRA",
-    "apps": 35,
+    "apps": 36,
     "goals": 4,
     "debut": "2026-01-28",
     "active": true
@@ -3998,7 +3998,7 @@
     "jersey": 31,
     "birthdate": "2004-07-14",
     "nationality": "ARG",
-    "apps": 18,
+    "apps": 19,
     "goals": 1,
     "debut": "2026-02-12",
     "active": true
@@ -4011,7 +4011,7 @@
     "jersey": 8,
     "birthdate": "1999-02-24",
     "nationality": "BRA",
-    "apps": 24,
+    "apps": 25,
     "goals": 0,
     "debut": "2026-02-05",
     "active": true
@@ -4024,7 +4024,7 @@
     "jersey": 99,
     "birthdate": "2002-04-17",
     "nationality": "URU",
-    "apps": 27,
+    "apps": 28,
     "goals": 2,
     "debut": "2026-01-28",
     "active": true
@@ -4037,7 +4037,7 @@
     "jersey": 14,
     "birthdate": "1997-11-14",
     "nationality": "BRA",
-    "apps": 28,
+    "apps": 29,
     "goals": 4,
     "debut": "2026-01-28",
     "active": true
@@ -4076,8 +4076,8 @@
     "jersey": 11,
     "birthdate": "2000-08-09",
     "nationality": "BRA",
-    "apps": 29,
-    "goals": 2,
+    "apps": 30,
+    "goals": 3,
     "debut": "2026-01-28",
     "active": true
   },
@@ -4128,7 +4128,7 @@
     "jersey": 4,
     "birthdate": "1997-03-07",
     "nationality": "BRA",
-    "apps": 10,
+    "apps": 11,
     "goals": 0,
     "debut": "2026-02-12",
     "active": true
@@ -4141,8 +4141,8 @@
     "jersey": 15,
     "birthdate": "1996-09-28",
     "nationality": "URU",
-    "apps": 22,
-    "goals": 0,
+    "apps": 23,
+    "goals": 1,
     "debut": "2026-01-28",
     "active": true
   },
@@ -5402,7 +5402,7 @@
     "jersey": 8,
     "birthdate": "2001-04-29",
     "nationality": "BRA",
-    "apps": 26,
+    "apps": 27,
     "goals": 10,
     "debut": "2026-01-30",
     "active": true
@@ -5411,12 +5411,12 @@
     "fullName": "Alex Telles",
     "shirtName": "A. Telles",
     "team": "bot",
-    "position": "M",
+    "position": "D",
     "jersey": 13,
     "birthdate": "1992-12-15",
     "nationality": "BRA",
-    "apps": 33,
-    "goals": 4,
+    "apps": 34,
+    "goals": 5,
     "debut": "2026-01-30",
     "active": true
   },
@@ -5424,11 +5424,11 @@
     "fullName": "Vitinho",
     "shirtName": "Vitinho",
     "team": "bot",
-    "position": "M",
+    "position": "D",
     "jersey": 2,
     "birthdate": "1999-07-23",
     "nationality": "BRA",
-    "apps": 34,
+    "apps": 35,
     "goals": 1,
     "debut": "2026-01-30",
     "active": true
@@ -5441,7 +5441,7 @@
     "jersey": 19,
     "birthdate": "1998-04-25",
     "nationality": "BRA",
-    "apps": 29,
+    "apps": 30,
     "goals": 7,
     "debut": "2026-01-30",
     "active": true
@@ -5454,7 +5454,7 @@
     "jersey": 10,
     "birthdate": "2007-04-17",
     "nationality": "ARG",
-    "apps": 29,
+    "apps": 30,
     "goals": 1,
     "debut": "2026-01-30",
     "active": true
@@ -5545,7 +5545,7 @@
     "jersey": 59,
     "birthdate": "2006-04-15",
     "nationality": "BRA",
-    "apps": 15,
+    "apps": 16,
     "goals": 0,
     "debut": "2026-05-17",
     "active": true
@@ -5554,11 +5554,11 @@
     "fullName": "Matheus Martins",
     "shirtName": "M. Martins",
     "team": "bot",
-    "position": "A",
+    "position": "M",
     "jersey": 11,
     "birthdate": "2003-07-16",
     "nationality": "BRA",
-    "apps": 29,
+    "apps": 30,
     "goals": 4,
     "debut": "2026-01-30",
     "active": true
@@ -6286,7 +6286,7 @@
     "jersey": 9,
     "birthdate": "1991-01-17",
     "nationality": "BRA",
-    "apps": 10,
+    "apps": 11,
     "goals": 2,
     "debut": "2026-09-12",
     "active": true
@@ -6442,7 +6442,7 @@
     "jersey": 23,
     "birthdate": "2004-03-31",
     "nationality": "ARG",
-    "apps": 17,
+    "apps": 18,
     "goals": 2,
     "debut": "2026-02-05",
     "active": true
@@ -7053,7 +7053,7 @@
     "jersey": 34,
     "birthdate": "2006-04-16",
     "nationality": "BRA",
-    "apps": 16,
+    "apps": 17,
     "goals": 1,
     "debut": "2026-03-18",
     "active": true
@@ -7924,7 +7924,7 @@
     "jersey": 6,
     "birthdate": "2002-06-01",
     "nationality": "ARG",
-    "apps": 28,
+    "apps": 29,
     "goals": 1,
     "debut": "2026-03-14",
     "active": true
@@ -7963,7 +7963,7 @@
     "jersey": 7,
     "birthdate": "1994-10-11",
     "nationality": "BRA",
-    "apps": 22,
+    "apps": 23,
     "goals": 1,
     "debut": "2026-03-14",
     "active": true
@@ -8314,7 +8314,7 @@
     "jersey": 75,
     "birthdate": "2007-04-06",
     "nationality": "BRA",
-    "apps": 18,
+    "apps": 19,
     "goals": 1,
     "debut": "2026-05-17",
     "active": true
@@ -9640,7 +9640,7 @@
     "jersey": 77,
     "birthdate": "2008-07-23",
     "nationality": "BRA",
-    "apps": 5,
+    "apps": 6,
     "goals": 0,
     "debut": "2026-07-21",
     "active": true
@@ -9952,7 +9952,7 @@
     "jersey": 12,
     "birthdate": "1998-06-03",
     "nationality": "BRA",
-    "apps": 14,
+    "apps": 15,
     "goals": 0,
     "debut": "2026-08-24",
     "active": true
@@ -10056,7 +10056,7 @@
     "jersey": 9,
     "birthdate": "2003-09-19",
     "nationality": "ARG",
-    "apps": 17,
+    "apps": 18,
     "goals": 4,
     "debut": "2026-07-26",
     "active": true
@@ -10875,7 +10875,7 @@
     "jersey": 3,
     "birthdate": "2001-01-29",
     "nationality": "BRA",
-    "apps": 3,
+    "apps": 4,
     "goals": 0,
     "debut": "2026-09-16",
     "active": true
@@ -11421,7 +11421,7 @@
     "jersey": 31,
     "birthdate": "1995-09-18",
     "nationality": "BRA",
-    "apps": 1,
+    "apps": 2,
     "goals": 0,
     "debut": "2026-11-19",
     "active": true
