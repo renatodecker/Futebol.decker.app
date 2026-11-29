@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:24:49.485Z",
+  "updatedAt": "2026-11-29T17:28:35.302Z",
   "table": [
     {
       "pos": 1,
@@ -104,20 +104,20 @@
     {
       "pos": 6,
       "team": "bah",
-      "pts": 54,
-      "played": 36,
-      "won": 14,
+      "pts": 57,
+      "played": 37,
+      "won": 15,
       "drawn": 12,
       "lost": 10,
-      "gf": 50,
-      "ga": 46,
-      "gd": 4,
+      "gf": 52,
+      "ga": 47,
+      "gd": 5,
       "form": [
-        "D",
         "W",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "zone": "sulamericana"
     },
@@ -265,19 +265,19 @@
       "pos": 14,
       "team": "bot",
       "pts": 43,
-      "played": 36,
+      "played": 37,
       "won": 11,
       "drawn": 10,
-      "lost": 15,
-      "gf": 47,
-      "ga": 58,
-      "gd": -11,
+      "lost": 16,
+      "gf": 48,
+      "ga": 60,
+      "gd": -12,
       "form": [
-        "L",
         "L",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": null
     },
