@@ -76,10 +76,10 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 36,
-      "goals": 20,
+      "playedMatches": 37,
+      "goals": 21,
       "assists": 7,
-      "penalties": null
+      "penalties": 1
     },
     {
       "player": {
@@ -107,7 +107,7 @@
         "venue": "Estádio Urbano Caldeira",
         "lastUpdated": "2023-02-18T08:43:18Z"
       },
-      "playedMatches": 29,
+      "playedMatches": 30,
       "goals": 16,
       "assists": 4,
       "penalties": 2
@@ -169,8 +169,8 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 35,
-      "goals": 13,
+      "playedMatches": 36,
+      "goals": 14,
       "assists": 9,
       "penalties": null
     },
@@ -207,6 +207,37 @@
     },
     {
       "player": {
+        "id": 276795,
+        "name": "Carlos Renê",
+        "firstName": "",
+        "lastName": "Carlos Renê",
+        "dateOfBirth": "2003-10-07",
+        "nationality": "Brazil",
+        "section": "Offence",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2026-03-29T09:41:53Z"
+      },
+      "team": {
+        "id": 1782,
+        "name": "EC Vitória",
+        "shortName": "Vitória",
+        "tla": "VIT",
+        "crest": "https://crests.football-data.org/1782.png",
+        "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
+        "website": "http://www.ecvitoria.com.br",
+        "founded": 1899,
+        "clubColors": "Red / Black",
+        "venue": "Estádio Manoel Barradas",
+        "lastUpdated": "2023-02-18T08:33:29Z"
+      },
+      "playedMatches": 28,
+      "goals": 12,
+      "assists": 3,
+      "penalties": null
+    },
+    {
+      "player": {
         "id": 37833,
         "name": "Carlos Vinícius",
         "firstName": "",
@@ -231,7 +262,7 @@
         "venue": "Arena do Grêmio",
         "lastUpdated": "2023-02-18T08:42:52Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 11,
       "assists": 2,
       "penalties": 2
@@ -297,37 +328,6 @@
       "goals": 11,
       "assists": 2,
       "penalties": 5
-    },
-    {
-      "player": {
-        "id": 276795,
-        "name": "Carlos Renê",
-        "firstName": "",
-        "lastName": "Carlos Renê",
-        "dateOfBirth": "2003-10-07",
-        "nationality": "Brazil",
-        "section": "Offence",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2026-03-29T09:41:53Z"
-      },
-      "team": {
-        "id": 1782,
-        "name": "EC Vitória",
-        "shortName": "Vitória",
-        "tla": "VIT",
-        "crest": "https://crests.football-data.org/1782.png",
-        "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
-        "website": "http://www.ecvitoria.com.br",
-        "founded": 1899,
-        "clubColors": "Red / Black",
-        "venue": "Estádio Manoel Barradas",
-        "lastUpdated": "2023-02-18T08:33:29Z"
-      },
-      "playedMatches": 27,
-      "goals": 11,
-      "assists": 2,
-      "penalties": null
     },
     {
       "player": {
@@ -424,6 +424,37 @@
     },
     {
       "player": {
+        "id": 8491,
+        "name": "Neymar",
+        "firstName": "",
+        "lastName": "Neymar",
+        "dateOfBirth": "1992-02-05",
+        "nationality": "Brazil",
+        "section": "Midfield",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2026-10-21T09:16:27Z"
+      },
+      "team": {
+        "id": 6685,
+        "name": "Santos FC",
+        "shortName": "Santos",
+        "tla": "SAN",
+        "crest": "https://crests.football-data.org/6685.png",
+        "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
+        "website": "http://santosfc.com.br",
+        "founded": 1912,
+        "clubColors": "Black / White",
+        "venue": "Estádio Urbano Caldeira",
+        "lastUpdated": "2023-02-18T08:43:18Z"
+      },
+      "playedMatches": 18,
+      "goals": 10,
+      "assists": 4,
+      "penalties": 5
+    },
+    {
+      "player": {
         "id": 42901,
         "name": "Luciano",
         "firstName": "",
@@ -510,7 +541,7 @@
         "venue": "Estádio Major Antônio Couto Pereira",
         "lastUpdated": "2023-02-18T08:43:33Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 9,
       "assists": 2,
       "penalties": null
@@ -541,41 +572,41 @@
         "venue": "Estádio Major Antônio Couto Pereira",
         "lastUpdated": "2023-02-18T08:43:33Z"
       },
-      "playedMatches": 35,
+      "playedMatches": 36,
       "goals": 9,
       "assists": 1,
       "penalties": null
     },
     {
       "player": {
-        "id": 8491,
-        "name": "Neymar",
+        "id": 183580,
+        "name": "Carlos Eduardo",
         "firstName": "",
-        "lastName": "Neymar",
-        "dateOfBirth": "1992-02-05",
+        "lastName": "Carlos Eduardo",
+        "dateOfBirth": "1989-10-17",
         "nationality": "Brazil",
         "section": "Midfield",
         "position": null,
         "shirtNumber": null,
-        "lastUpdated": "2026-10-21T09:16:27Z"
+        "lastUpdated": "2023-07-30T23:15:44Z"
       },
       "team": {
-        "id": 6685,
-        "name": "Santos FC",
-        "shortName": "Santos",
-        "tla": "SAN",
-        "crest": "https://crests.football-data.org/6685.png",
-        "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
-        "website": "http://santosfc.com.br",
-        "founded": 1912,
-        "clubColors": "Black / White",
-        "venue": "Estádio Urbano Caldeira",
-        "lastUpdated": "2023-02-18T08:43:18Z"
+        "id": 4364,
+        "name": "Mirassol FC",
+        "shortName": "Mirassol",
+        "tla": "MIR",
+        "crest": "https://crests.football-data.org/4364.png",
+        "address": "null Mirassol, SP null",
+        "website": "http://www.mirassolfc.com.br",
+        "founded": 1925,
+        "clubColors": "Green / Yellow",
+        "venue": "Estádio José Maria de Campos Maia",
+        "lastUpdated": "2023-07-31T08:47:23Z"
       },
-      "playedMatches": 17,
+      "playedMatches": 29,
       "goals": 8,
-      "assists": 3,
-      "penalties": 4
+      "assists": null,
+      "penalties": null
     },
     {
       "player": {
@@ -603,7 +634,7 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 29,
+      "playedMatches": 30,
       "goals": 8,
       "assists": 9,
       "penalties": 1
@@ -641,6 +672,37 @@
     },
     {
       "player": {
+        "id": 192626,
+        "name": "Kaio César",
+        "firstName": "",
+        "lastName": "Kaio Andrade",
+        "dateOfBirth": "2004-02-15",
+        "nationality": "Brazil",
+        "section": "Right Winger",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2024-11-01T22:50:30Z"
+      },
+      "team": {
+        "id": 1779,
+        "name": "SC Corinthians Paulista",
+        "shortName": "Corinthians",
+        "tla": "COR",
+        "crest": "https://crests.football-data.org/1779.png",
+        "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
+        "website": "http://www.corinthians.com.br",
+        "founded": 1910,
+        "clubColors": "Black / White",
+        "venue": "Neo Química Arena",
+        "lastUpdated": "2024-07-29T17:24:47Z"
+      },
+      "playedMatches": 26,
+      "goals": 8,
+      "assists": 3,
+      "penalties": null
+    },
+    {
+      "player": {
         "id": 8606,
         "name": "Stiven Mendoza",
         "firstName": "John",
@@ -665,40 +727,9 @@
         "venue": "Estádio Joaquim Américo Guimarães",
         "lastUpdated": "2022-04-06T13:14:06Z"
       },
-      "playedMatches": 36,
+      "playedMatches": 37,
       "goals": 7,
       "assists": 1,
-      "penalties": null
-    },
-    {
-      "player": {
-        "id": 183580,
-        "name": "Carlos Eduardo",
-        "firstName": "",
-        "lastName": "Carlos Eduardo",
-        "dateOfBirth": "1989-10-17",
-        "nationality": "Brazil",
-        "section": "Midfield",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2023-07-30T23:15:44Z"
-      },
-      "team": {
-        "id": 4364,
-        "name": "Mirassol FC",
-        "shortName": "Mirassol",
-        "tla": "MIR",
-        "crest": "https://crests.football-data.org/4364.png",
-        "address": "null Mirassol, SP null",
-        "website": "http://www.mirassolfc.com.br",
-        "founded": 1925,
-        "clubColors": "Green / Yellow",
-        "venue": "Estádio José Maria de Campos Maia",
-        "lastUpdated": "2023-07-31T08:47:23Z"
-      },
-      "playedMatches": 28,
-      "goals": 7,
-      "assists": null,
       "penalties": null
     },
     {
@@ -820,7 +851,7 @@
         "venue": "Estádio José Pinheiro Borba",
         "lastUpdated": "2023-02-18T08:43:22Z"
       },
-      "playedMatches": 35,
+      "playedMatches": 36,
       "goals": 7,
       "assists": 4,
       "penalties": null
@@ -851,7 +882,7 @@
         "venue": "Estádio Nabi Abi Chedid",
         "lastUpdated": "2023-02-18T08:43:26Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 7,
       "assists": 3,
       "penalties": null
@@ -882,7 +913,7 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 26,
+      "playedMatches": 27,
       "goals": 7,
       "assists": 1,
       "penalties": null
@@ -920,37 +951,6 @@
     },
     {
       "player": {
-        "id": 192626,
-        "name": "Kaio César",
-        "firstName": "",
-        "lastName": "Kaio Andrade",
-        "dateOfBirth": "2004-02-15",
-        "nationality": "Brazil",
-        "section": "Right Winger",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2024-11-01T22:50:30Z"
-      },
-      "team": {
-        "id": 1779,
-        "name": "SC Corinthians Paulista",
-        "shortName": "Corinthians",
-        "tla": "COR",
-        "crest": "https://crests.football-data.org/1779.png",
-        "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
-        "website": "http://www.corinthians.com.br",
-        "founded": 1910,
-        "clubColors": "Black / White",
-        "venue": "Neo Química Arena",
-        "lastUpdated": "2024-07-29T17:24:47Z"
-      },
-      "playedMatches": 25,
-      "goals": 7,
-      "assists": 3,
-      "penalties": null
-    },
-    {
-      "player": {
         "id": 12837,
         "name": "Renato Kayzer",
         "firstName": "",
@@ -975,9 +975,9 @@
         "venue": "Estádio Manoel Barradas",
         "lastUpdated": "2023-02-18T08:33:29Z"
       },
-      "playedMatches": 30,
+      "playedMatches": 31,
       "goals": 6,
-      "assists": 2,
+      "assists": 3,
       "penalties": 1
     },
     {
@@ -1068,7 +1068,7 @@
         "venue": "Estádio Manoel Barradas",
         "lastUpdated": "2023-02-18T08:33:29Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 6,
       "assists": 4,
       "penalties": 2
@@ -1099,7 +1099,7 @@
         "venue": "Estádio José Pinheiro Borba",
         "lastUpdated": "2023-02-18T08:43:22Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 6,
       "assists": 2,
       "penalties": 1
@@ -1130,7 +1130,7 @@
         "venue": "Estádio Raimundo Sampaio",
         "lastUpdated": "2022-12-28T10:32:33Z"
       },
-      "playedMatches": 30,
+      "playedMatches": 31,
       "goals": 6,
       "assists": 2,
       "penalties": null
@@ -1223,7 +1223,7 @@
         "venue": "Estádio Nabi Abi Chedid",
         "lastUpdated": "2023-02-18T08:43:26Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 6,
       "assists": 2,
       "penalties": null
@@ -1254,7 +1254,7 @@
         "venue": "Estádio Joaquim Américo Guimarães",
         "lastUpdated": "2022-04-06T13:14:06Z"
       },
-      "playedMatches": 36,
+      "playedMatches": 37,
       "goals": 6,
       "assists": null,
       "penalties": null
@@ -1409,7 +1409,7 @@
         "venue": "Estádio Major Antônio Couto Pereira",
         "lastUpdated": "2023-02-18T08:43:33Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 5,
       "assists": 2,
       "penalties": null
@@ -1440,7 +1440,7 @@
         "venue": "Neo Química Arena",
         "lastUpdated": "2024-07-29T17:24:47Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 5,
       "assists": 2,
       "penalties": null
@@ -1471,7 +1471,7 @@
         "venue": "Estádio Club de Regatas Vasco da Gama",
         "lastUpdated": "2023-02-18T08:43:37Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 5,
       "assists": 1,
       "penalties": null
@@ -1502,7 +1502,7 @@
         "venue": "Estádio Manoel Barradas",
         "lastUpdated": "2023-02-18T08:33:29Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 5,
       "assists": 7,
       "penalties": 1
@@ -1602,6 +1602,37 @@
     },
     {
       "player": {
+        "id": 1325,
+        "name": "Yuri Alberto",
+        "firstName": "",
+        "lastName": "Yuri Alberto",
+        "dateOfBirth": "2001-03-18",
+        "nationality": "Brazil",
+        "section": "Offence",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2025-03-10T09:42:27Z"
+      },
+      "team": {
+        "id": 1779,
+        "name": "SC Corinthians Paulista",
+        "shortName": "Corinthians",
+        "tla": "COR",
+        "crest": "https://crests.football-data.org/1779.png",
+        "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
+        "website": "http://www.corinthians.com.br",
+        "founded": 1910,
+        "clubColors": "Black / White",
+        "venue": "Neo Química Arena",
+        "lastUpdated": "2024-07-29T17:24:47Z"
+      },
+      "playedMatches": 24,
+      "goals": 5,
+      "assists": 2,
+      "penalties": 1
+    },
+    {
+      "player": {
         "id": 1129,
         "name": "Alerrandro",
         "firstName": "",
@@ -1657,7 +1688,7 @@
         "venue": "Estádio Raimundo Sampaio",
         "lastUpdated": "2022-12-28T10:32:33Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 5,
       "assists": 4,
       "penalties": null
@@ -1719,7 +1750,7 @@
         "venue": "Estádio Club de Regatas Vasco da Gama",
         "lastUpdated": "2023-02-18T08:43:37Z"
       },
-      "playedMatches": 31,
+      "playedMatches": 32,
       "goals": 5,
       "assists": 5,
       "penalties": null
@@ -1781,9 +1812,40 @@
         "venue": "Estádio José Pinheiro Borba",
         "lastUpdated": "2023-02-18T08:43:22Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 5,
       "assists": 4,
+      "penalties": null
+    },
+    {
+      "player": {
+        "id": 73210,
+        "name": "Bruno Duarte",
+        "firstName": "",
+        "lastName": "Bruno Duarte",
+        "dateOfBirth": "1996-03-24",
+        "nationality": "Brazil",
+        "section": "Centre-Forward",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2024-11-01T22:50:30Z"
+      },
+      "team": {
+        "id": 1780,
+        "name": "CR Vasco da Gama",
+        "shortName": "Vasco da Gama",
+        "tla": "VAS",
+        "crest": "https://crests.football-data.org/1780.png",
+        "address": "Rua Gen. Almério de Moura 131, Bairro Vasco da Gama Rio de Janeiro, RJ 20921-060",
+        "website": "http://www.vasco.com.br",
+        "founded": 1898,
+        "clubColors": "Black / White",
+        "venue": "Estádio Club de Regatas Vasco da Gama",
+        "lastUpdated": "2023-02-18T08:43:37Z"
+      },
+      "playedMatches": 12,
+      "goals": 5,
+      "assists": 2,
       "penalties": null
     },
     {
@@ -1812,9 +1874,40 @@
         "venue": "Estádio Raimundo Sampaio",
         "lastUpdated": "2022-12-28T10:32:33Z"
       },
-      "playedMatches": 27,
+      "playedMatches": 28,
       "goals": 4,
       "assists": 2,
+      "penalties": null
+    },
+    {
+      "player": {
+        "id": 61447,
+        "name": "Gabriel Baralhas",
+        "firstName": "",
+        "lastName": "Baralhas",
+        "dateOfBirth": "1998-10-10",
+        "nationality": "Brazil",
+        "section": "Midfield",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2023-07-31T10:01:17Z"
+      },
+      "team": {
+        "id": 1782,
+        "name": "EC Vitória",
+        "shortName": "Vitória",
+        "tla": "VIT",
+        "crest": "https://crests.football-data.org/1782.png",
+        "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
+        "website": "http://www.ecvitoria.com.br",
+        "founded": 1899,
+        "clubColors": "Red / Black",
+        "venue": "Estádio Manoel Barradas",
+        "lastUpdated": "2023-02-18T08:33:29Z"
+      },
+      "playedMatches": 22,
+      "goals": 4,
+      "assists": 3,
       "penalties": null
     },
     {
@@ -1967,7 +2060,7 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 27,
+      "playedMatches": 28,
       "goals": 4,
       "assists": 4,
       "penalties": 1
@@ -1998,9 +2091,9 @@
         "venue": "Estádio José Maria de Campos Maia",
         "lastUpdated": "2023-07-31T08:47:23Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 4,
-      "assists": 5,
+      "assists": 6,
       "penalties": null
     },
     {
@@ -2122,7 +2215,7 @@
         "venue": "Estádio Joaquim Américo Guimarães",
         "lastUpdated": "2022-04-06T13:14:06Z"
       },
-      "playedMatches": 29,
+      "playedMatches": 30,
       "goals": 4,
       "assists": 1,
       "penalties": null
@@ -2156,6 +2249,37 @@
       "playedMatches": 32,
       "goals": 4,
       "assists": 1,
+      "penalties": null
+    },
+    {
+      "player": {
+        "id": 8863,
+        "name": "Francis Amuzu",
+        "firstName": "Francis",
+        "lastName": "Amuzu",
+        "dateOfBirth": "1999-08-23",
+        "nationality": "Belgium",
+        "section": "Offence",
+        "position": null,
+        "shirtNumber": 40,
+        "lastUpdated": "2026-06-01T11:16:29Z"
+      },
+      "team": {
+        "id": 1767,
+        "name": "Grêmio FBPA",
+        "shortName": "Grêmio",
+        "tla": "FBP",
+        "crest": "https://crests.football-data.org/1767.png",
+        "address": "Avenida Padre Leopoldo Bretano, 110, Humaitá Porto Alegre, RS 90250-590",
+        "website": "http://www.gremio.net",
+        "founded": 1903,
+        "clubColors": "Blue / Black / White",
+        "venue": "Arena do Grêmio",
+        "lastUpdated": "2023-02-18T08:42:52Z"
+      },
+      "playedMatches": 32,
+      "goals": 4,
+      "assists": 4,
       "penalties": null
     },
     {
@@ -2253,37 +2377,6 @@
     },
     {
       "player": {
-        "id": 1325,
-        "name": "Yuri Alberto",
-        "firstName": "",
-        "lastName": "Yuri Alberto",
-        "dateOfBirth": "2001-03-18",
-        "nationality": "Brazil",
-        "section": "Offence",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2025-03-10T09:42:27Z"
-      },
-      "team": {
-        "id": 1779,
-        "name": "SC Corinthians Paulista",
-        "shortName": "Corinthians",
-        "tla": "COR",
-        "crest": "https://crests.football-data.org/1779.png",
-        "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
-        "website": "http://www.corinthians.com.br",
-        "founded": 1910,
-        "clubColors": "Black / White",
-        "venue": "Neo Química Arena",
-        "lastUpdated": "2024-07-29T17:24:47Z"
-      },
-      "playedMatches": 23,
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1
-    },
-    {
-      "player": {
         "id": 285271,
         "name": "André Luiz",
         "firstName": "",
@@ -2308,7 +2401,7 @@
         "venue": "Neo Química Arena",
         "lastUpdated": "2024-07-29T17:24:47Z"
       },
-      "playedMatches": 25,
+      "playedMatches": 26,
       "goals": 4,
       "assists": 2,
       "penalties": null
@@ -2401,7 +2494,7 @@
         "venue": "Estádio Major Antônio Couto Pereira",
         "lastUpdated": "2023-02-18T08:43:33Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 4,
       "assists": 1,
       "penalties": null
@@ -2432,9 +2525,9 @@
         "venue": "Estadio Jornalista Mário Filho",
         "lastUpdated": "2022-04-06T13:13:43Z"
       },
-      "playedMatches": 29,
+      "playedMatches": 30,
       "goals": 4,
-      "assists": 2,
+      "assists": 3,
       "penalties": 4
     },
     {
@@ -2463,7 +2556,7 @@
         "venue": "Estádio Urbano Caldeira",
         "lastUpdated": "2023-02-18T08:43:18Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 4,
       "assists": 3,
       "penalties": 2
@@ -2497,6 +2590,37 @@
       "playedMatches": 29,
       "goals": 4,
       "assists": 7,
+      "penalties": null
+    },
+    {
+      "player": {
+        "id": 103448,
+        "name": "Edson Carioca",
+        "firstName": "",
+        "lastName": "Edson Carioca",
+        "dateOfBirth": "1998-06-04",
+        "nationality": "Brazil",
+        "section": "Midfield",
+        "position": null,
+        "shirtNumber": null,
+        "lastUpdated": "2024-06-17T09:41:58Z"
+      },
+      "team": {
+        "id": 4364,
+        "name": "Mirassol FC",
+        "shortName": "Mirassol",
+        "tla": "MIR",
+        "crest": "https://crests.football-data.org/4364.png",
+        "address": "null Mirassol, SP null",
+        "website": "http://www.mirassolfc.com.br",
+        "founded": 1925,
+        "clubColors": "Green / Yellow",
+        "venue": "Estádio José Maria de Campos Maia",
+        "lastUpdated": "2023-07-31T08:47:23Z"
+      },
+      "playedMatches": 26,
+      "goals": 4,
+      "assists": 1,
       "penalties": null
     },
     {
@@ -2556,7 +2680,7 @@
         "venue": "Estádio Joaquim Américo Guimarães",
         "lastUpdated": "2022-04-06T13:14:06Z"
       },
-      "playedMatches": 12,
+      "playedMatches": 13,
       "goals": 4,
       "assists": 3,
       "penalties": null
@@ -2618,7 +2742,7 @@
         "venue": "Neo Química Arena",
         "lastUpdated": "2024-07-29T17:24:47Z"
       },
-      "playedMatches": 34,
+      "playedMatches": 35,
       "goals": 4,
       "assists": 1,
       "penalties": null
@@ -2687,16 +2811,16 @@
     },
     {
       "player": {
-        "id": 73210,
-        "name": "Bruno Duarte",
-        "firstName": "",
-        "lastName": "Bruno Duarte",
-        "dateOfBirth": "1996-03-24",
-        "nationality": "Brazil",
-        "section": "Centre-Forward",
+        "id": 204066,
+        "name": "Alan Lescano",
+        "firstName": "Alan",
+        "lastName": "Lescano",
+        "dateOfBirth": "2001-11-11",
+        "nationality": "Argentina",
+        "section": "Midfield",
         "position": null,
         "shirtNumber": null,
-        "lastUpdated": "2024-11-01T22:50:30Z"
+        "lastUpdated": "2026-07-21T21:58:48Z"
       },
       "team": {
         "id": 1780,
@@ -2713,8 +2837,8 @@
       },
       "playedMatches": 11,
       "goals": 4,
-      "assists": 2,
-      "penalties": null
+      "assists": null,
+      "penalties": 1
     },
     {
       "player": {
@@ -2742,38 +2866,7 @@
         "venue": "Estádio Nabi Abi Chedid",
         "lastUpdated": "2023-02-18T08:43:26Z"
       },
-      "playedMatches": 32,
-      "goals": 3,
-      "assists": 3,
-      "penalties": null
-    },
-    {
-      "player": {
-        "id": 61447,
-        "name": "Gabriel Baralhas",
-        "firstName": "",
-        "lastName": "Baralhas",
-        "dateOfBirth": "1998-10-10",
-        "nationality": "Brazil",
-        "section": "Midfield",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2023-07-31T10:01:17Z"
-      },
-      "team": {
-        "id": 1782,
-        "name": "EC Vitória",
-        "shortName": "Vitória",
-        "tla": "VIT",
-        "crest": "https://crests.football-data.org/1782.png",
-        "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
-        "website": "http://www.ecvitoria.com.br",
-        "founded": 1899,
-        "clubColors": "Red / Black",
-        "venue": "Estádio Manoel Barradas",
-        "lastUpdated": "2023-02-18T08:33:29Z"
-      },
-      "playedMatches": 21,
+      "playedMatches": 33,
       "goals": 3,
       "assists": 3,
       "penalties": null
@@ -2866,7 +2959,7 @@
         "venue": "Estádio Urbano Caldeira",
         "lastUpdated": "2023-02-18T08:43:18Z"
       },
-      "playedMatches": 12,
+      "playedMatches": 13,
       "goals": 3,
       "assists": 1,
       "penalties": null
@@ -2897,7 +2990,7 @@
         "venue": "Estádio Club de Regatas Vasco da Gama",
         "lastUpdated": "2023-02-18T08:43:37Z"
       },
-      "playedMatches": 33,
+      "playedMatches": 34,
       "goals": 3,
       "assists": 5,
       "penalties": 1
@@ -2990,7 +3083,7 @@
         "venue": "Neo Química Arena",
         "lastUpdated": "2024-07-29T17:24:47Z"
       },
-      "playedMatches": 32,
+      "playedMatches": 33,
       "goals": 3,
       "assists": 7,
       "penalties": null
@@ -3022,99 +3115,6 @@
         "lastUpdated": "2023-09-09T10:24:14Z"
       },
       "playedMatches": 34,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null
-    },
-    {
-      "player": {
-        "id": 203341,
-        "name": "Cauan Lucas",
-        "firstName": "",
-        "lastName": "Cauan Barros",
-        "dateOfBirth": "2004-05-06",
-        "nationality": "Brazil",
-        "section": "Midfield",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2025-08-10T09:42:09Z"
-      },
-      "team": {
-        "id": 1780,
-        "name": "CR Vasco da Gama",
-        "shortName": "Vasco da Gama",
-        "tla": "VAS",
-        "crest": "https://crests.football-data.org/1780.png",
-        "address": "Rua Gen. Almério de Moura 131, Bairro Vasco da Gama Rio de Janeiro, RJ 20921-060",
-        "website": "http://www.vasco.com.br",
-        "founded": 1898,
-        "clubColors": "Black / White",
-        "venue": "Estádio Club de Regatas Vasco da Gama",
-        "lastUpdated": "2023-02-18T08:43:37Z"
-      },
-      "playedMatches": 24,
-      "goals": 3,
-      "assists": null,
-      "penalties": null
-    },
-    {
-      "player": {
-        "id": 115184,
-        "name": "Ramon",
-        "firstName": "",
-        "lastName": "Ramon",
-        "dateOfBirth": "2001-03-13",
-        "nationality": "Brazil",
-        "section": "Left-Back",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2024-08-12T11:57:14Z"
-      },
-      "team": {
-        "id": 1782,
-        "name": "EC Vitória",
-        "shortName": "Vitória",
-        "tla": "VIT",
-        "crest": "https://crests.football-data.org/1782.png",
-        "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
-        "website": "http://www.ecvitoria.com.br",
-        "founded": 1899,
-        "clubColors": "Red / Black",
-        "venue": "Estádio Manoel Barradas",
-        "lastUpdated": "2023-02-18T08:33:29Z"
-      },
-      "playedMatches": 24,
-      "goals": 3,
-      "assists": null,
-      "penalties": null
-    },
-    {
-      "player": {
-        "id": 218422,
-        "name": "Neizer Villarreal",
-        "firstName": "Néiser",
-        "lastName": "Villarreal",
-        "dateOfBirth": "2005-04-24",
-        "nationality": "Colombia",
-        "section": "Offence",
-        "position": null,
-        "shirtNumber": null,
-        "lastUpdated": "2025-09-24T09:43:49Z"
-      },
-      "team": {
-        "id": 1771,
-        "name": "Cruzeiro EC",
-        "shortName": "Cruzeiro",
-        "tla": "CRU",
-        "crest": "https://crests.football-data.org/1771.png",
-        "address": "Rua Timbiras 2903, Bairro Preto Belo Horizonte, MG 30140-062",
-        "website": "http://www.cruzeiro.com.br",
-        "founded": 1921,
-        "clubColors": "Blue / White",
-        "venue": "Estádio Governador Magalhães Pinto",
-        "lastUpdated": "2022-04-10T11:03:46Z"
-      },
-      "playedMatches": 25,
       "goals": 3,
       "assists": 1,
       "penalties": null
