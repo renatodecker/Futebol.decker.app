@@ -373,11 +373,10 @@ UID:bra-a-r37-cor-gre@futebol.decker.app.br
 DTSTAMP:20261129T213000Z
 DTSTART:20261129T213000Z
 DTEND:20261129T233000Z
-SUMMARY:Corinthians x Grêmio
-DESCRIPTION:Rodada 37 · Brasileirão Série A · Agendado · Local prováv
- el (mandante ainda não confirmou)
+SUMMARY:Corinthians 3x1 Grêmio
+DESCRIPTION:Rodada 37 · Brasileirão Série A · Encerrado
 STATUS:CONFIRMED
-LOCATION:Neo Química Arena (provável)
+LOCATION:Neo Química Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bra-a-r38-gre-mir@futebol.decker.app.br
