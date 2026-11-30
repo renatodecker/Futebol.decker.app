@@ -21,13 +21,13 @@
     "p-espn-245858": {
       "goals": 1,
       "assists": 3,
-      "yellow": 4,
+      "yellow": 5,
       "red": 1
     },
     "p-espn-262111": {
       "goals": 0,
       "assists": 1,
-      "yellow": 6,
+      "yellow": 7,
       "red": 0
     },
     "p-espn-289046": {
@@ -61,7 +61,7 @@
       "red": 1
     },
     "p-espn-269852": {
-      "goals": 3,
+      "goals": 4,
       "assists": 3,
       "yellow": 5,
       "red": 0
@@ -80,8 +80,8 @@
     },
     "p-espn-227314": {
       "goals": 6,
-      "assists": 2,
-      "yellow": 4,
+      "assists": 3,
+      "yellow": 5,
       "red": 0
     },
     "p-espn-256044": {
@@ -135,19 +135,19 @@
     "p-espn-257335": {
       "goals": 0,
       "assists": 0,
-      "yellow": 9,
+      "yellow": 10,
       "red": 1
     },
     "p-espn-150215": {
-      "goals": 1,
-      "assists": 10,
+      "goals": 2,
+      "assists": 11,
       "yellow": 2,
       "red": 1
     },
     "p-espn-243831": {
       "goals": 1,
-      "assists": 1,
-      "yellow": 5,
+      "assists": 2,
+      "yellow": 6,
       "red": 1
     },
     "p-espn-171993": {
@@ -379,7 +379,7 @@
       "red": 0
     },
     "p-espn-235017": {
-      "goals": 20,
+      "goals": 21,
       "assists": 5,
       "yellow": 2,
       "red": 0
@@ -404,8 +404,8 @@
     },
     "p-espn-165778": {
       "goals": 4,
-      "assists": 3,
-      "yellow": 4,
+      "assists": 4,
+      "yellow": 5,
       "red": 2
     },
     "p-espn-130372": {
@@ -427,7 +427,7 @@
       "red": 0
     },
     "p-espn-174782": {
-      "goals": 8,
+      "goals": 9,
       "assists": 1,
       "yellow": 4,
       "red": 1
@@ -555,11 +555,11 @@
     "p-espn-76818": {
       "goals": 1,
       "assists": 0,
-      "yellow": 10,
+      "yellow": 11,
       "red": 0
     },
     "p-espn-253937": {
-      "goals": 13,
+      "goals": 14,
       "assists": 9,
       "yellow": 5,
       "red": 0
@@ -567,7 +567,7 @@
     "p-espn-357358": {
       "goals": 1,
       "assists": 2,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0
     },
     "p-espn-268472": {
@@ -614,8 +614,8 @@
     },
     "p-espn-299967": {
       "goals": 4,
-      "assists": 5,
-      "yellow": 2,
+      "assists": 6,
+      "yellow": 3,
       "red": 0
     },
     "p-espn-250899": {
@@ -663,7 +663,7 @@
     "p-espn-236353": {
       "goals": 0,
       "assists": 2,
-      "yellow": 8,
+      "yellow": 9,
       "red": 0
     },
     "p-espn-252609": {
@@ -733,7 +733,7 @@
       "red": 2
     },
     "p-espn-269079": {
-      "goals": 3,
+      "goals": 4,
       "assists": 4,
       "yellow": 1,
       "red": 0
@@ -1071,7 +1071,7 @@
     "p-espn-399179": {
       "goals": 0,
       "assists": 3,
-      "yellow": 4,
+      "yellow": 5,
       "red": 0
     },
     "p-espn-361383": {
@@ -1137,7 +1137,7 @@
     "p-espn-248584": {
       "goals": 7,
       "assists": 3,
-      "yellow": 6,
+      "yellow": 7,
       "red": 0
     },
     "p-espn-168981": {
@@ -1286,14 +1286,14 @@
     },
     "p-espn-195756": {
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "yellow": 4,
       "red": 0
     },
     "p-espn-148189": {
       "goals": 0,
       "assists": 1,
-      "yellow": 5,
+      "yellow": 6,
       "red": 0
     },
     "p-espn-158382": {
@@ -1375,8 +1375,8 @@
       "red": 0
     },
     "p-espn-132948": {
-      "goals": 8,
-      "assists": 3,
+      "goals": 10,
+      "assists": 4,
       "yellow": 9,
       "red": 1
     },
@@ -1531,15 +1531,15 @@
       "red": 0
     },
     "p-espn-347456": {
-      "goals": 7,
+      "goals": 8,
       "assists": 3,
-      "yellow": 4,
+      "yellow": 5,
       "red": 0
     },
     "p-espn-159255": {
       "goals": 2,
       "assists": 1,
-      "yellow": 4,
+      "yellow": 5,
       "red": 0
     },
     "p-espn-269813": {
@@ -1581,7 +1581,7 @@
     "p-espn-173351": {
       "goals": 0,
       "assists": 1,
-      "yellow": 7,
+      "yellow": 8,
       "red": 0
     },
     "p-espn-276741": {
@@ -1593,7 +1593,7 @@
     "p-espn-128368": {
       "goals": 0,
       "assists": 1,
-      "yellow": 5,
+      "yellow": 6,
       "red": 0
     },
     "p-espn-157743": {
@@ -1647,7 +1647,7 @@
     "p-espn-257744": {
       "goals": 1,
       "assists": 2,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0
     },
     "p-espn-334065": {
@@ -1783,7 +1783,7 @@
       "red": 0
     },
     "p-espn-266666": {
-      "goals": 4,
+      "goals": 5,
       "assists": 2,
       "yellow": 2,
       "red": 1
@@ -1863,7 +1863,7 @@
     "p-espn-399297": {
       "goals": 0,
       "assists": 0,
-      "yellow": 7,
+      "yellow": 8,
       "red": 1
     },
     "p-espn-131245": {
@@ -1879,7 +1879,7 @@
       "red": 0
     },
     "p-espn-94310": {
-      "goals": 3,
+      "goals": 4,
       "assists": 1,
       "yellow": 6,
       "red": 1
@@ -1891,7 +1891,7 @@
       "red": 0
     },
     "p-espn-304656": {
-      "goals": 1,
+      "goals": 2,
       "assists": 3,
       "yellow": 5,
       "red": 1
@@ -2127,7 +2127,7 @@
     "p-espn-233888": {
       "goals": 1,
       "assists": 0,
-      "yellow": 2,
+      "yellow": 3,
       "red": 0
     },
     "p-espn-220747": {
@@ -2151,7 +2151,7 @@
     "p-espn-188143": {
       "goals": 0,
       "assists": 0,
-      "yellow": 10,
+      "yellow": 11,
       "red": 0
     },
     "p-espn-201683": {
@@ -2281,15 +2281,15 @@
       "red": 0
     },
     "p-espn-379359": {
-      "goals": 12,
-      "assists": 2,
+      "goals": 13,
+      "assists": 3,
       "yellow": 3,
       "red": 0
     },
     "p-espn-383950": {
       "goals": 1,
       "assists": 0,
-      "yellow": 5,
+      "yellow": 6,
       "red": 0
     },
     "p-espn-253009": {
@@ -2341,7 +2341,7 @@
       "red": 1
     },
     "p-espn-200826": {
-      "goals": 1,
+      "goals": 2,
       "assists": 3,
       "yellow": 1,
       "red": 0
@@ -2421,7 +2421,7 @@
     "p-espn-295006": {
       "goals": 0,
       "assists": 1,
-      "yellow": 5,
+      "yellow": 6,
       "red": 0
     },
     "p-espn-254464": {
@@ -2656,7 +2656,7 @@
       "goals": 0,
       "assists": 0,
       "yellow": 1,
-      "red": 0
+      "red": 1
     },
     "p-espn-269675": {
       "goals": 1,
@@ -2695,7 +2695,7 @@
       "red": 1
     },
     "p-espn-173621": {
-      "goals": 1,
+      "goals": 2,
       "assists": 0,
       "yellow": 4,
       "red": 0
@@ -2853,14 +2853,14 @@
     "p-espn-238449": {
       "goals": 1,
       "assists": 0,
-      "yellow": 4,
+      "yellow": 5,
       "red": 0
     },
     "p-espn-383983": {
       "goals": 2,
       "assists": 1,
-      "yellow": 3,
-      "red": 0
+      "yellow": 4,
+      "red": 1
     },
     "p-espn-201531": {
       "goals": 0,
@@ -3045,7 +3045,7 @@
     "p-espn-312657": {
       "goals": 1,
       "assists": 0,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0
     },
     "p-espn-287862": {
@@ -3133,7 +3133,7 @@
       "red": 0
     },
     "p-espn-292259": {
-      "goals": 4,
+      "goals": 5,
       "assists": 2,
       "yellow": 1,
       "red": 0
@@ -3199,7 +3199,7 @@
       "red": 1
     },
     "p-espn-336485": {
-      "goals": 3,
+      "goals": 4,
       "assists": 0,
       "yellow": 1,
       "red": 0
@@ -3398,7 +3398,7 @@
     },
     "p-espn-318606": {
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "yellow": 0,
       "red": 0
     },
@@ -3473,13 +3473,25 @@
       "assists": 0,
       "yellow": 1,
       "red": 0
+    },
+    "p-espn-201623": {
+      "goals": 0,
+      "assists": 1,
+      "yellow": 1,
+      "red": 0
+    },
+    "p-espn-194929": {
+      "goals": 0,
+      "assists": 0,
+      "yellow": 1,
+      "red": 0
     }
   },
   "teams": {
     "cam": {
       "goals": 45,
-      "conceded": 41,
-      "yellow": 61,
+      "conceded": 43,
+      "yellow": 63,
       "red": 5
     },
     "pal": {
@@ -3489,9 +3501,9 @@
       "red": 5
     },
     "vit": {
-      "goals": 42,
-      "conceded": 54,
-      "yellow": 81,
+      "goals": 44,
+      "conceded": 57,
+      "yellow": 83,
       "red": 4
     },
     "rem": {
@@ -3501,28 +3513,28 @@
       "red": 5
     },
     "int": {
-      "goals": 41,
+      "goals": 42,
       "conceded": 49,
-      "yellow": 92,
+      "yellow": 94,
       "red": 5
     },
     "cap": {
       "goals": 56,
-      "conceded": 47,
-      "yellow": 77,
+      "conceded": 50,
+      "yellow": 78,
       "red": 3
     },
     "cfc": {
-      "goals": 41,
-      "conceded": 52,
-      "yellow": 69,
+      "goals": 43,
+      "conceded": 54,
+      "yellow": 72,
       "red": 8
     },
     "bra": {
       "goals": 46,
-      "conceded": 41,
-      "yellow": 95,
-      "red": 5
+      "conceded": 42,
+      "yellow": 98,
+      "red": 6
     },
     "flu": {
       "goals": 57,
@@ -3531,10 +3543,10 @@
       "red": 3
     },
     "gre": {
-      "goals": 40,
-      "conceded": 47,
-      "yellow": 91,
-      "red": 5
+      "goals": 41,
+      "conceded": 50,
+      "yellow": 94,
+      "red": 6
     },
     "cha": {
       "goals": 37,
@@ -3543,15 +3555,15 @@
       "red": 2
     },
     "san": {
-      "goals": 51,
-      "conceded": 51,
-      "yellow": 104,
+      "goals": 54,
+      "conceded": 53,
+      "yellow": 107,
       "red": 5
     },
     "cor": {
-      "goals": 41,
-      "conceded": 43,
-      "yellow": 94,
+      "goals": 44,
+      "conceded": 44,
+      "yellow": 97,
       "red": 6
     },
     "bah": {
@@ -3567,21 +3579,21 @@
       "red": 3
     },
     "fla": {
-      "goals": 72,
-      "conceded": 31,
-      "yellow": 74,
+      "goals": 74,
+      "conceded": 33,
+      "yellow": 75,
       "red": 7
     },
     "mir": {
-      "goals": 39,
+      "goals": 42,
       "conceded": 47,
-      "yellow": 85,
+      "yellow": 88,
       "red": 6
     },
     "vas": {
-      "goals": 47,
+      "goals": 49,
       "conceded": 52,
-      "yellow": 68,
+      "yellow": 70,
       "red": 3
     },
     "bot": {
@@ -3597,5 +3609,5 @@
       "red": 4
     }
   },
-  "updatedAt": "2026-11-29T13:53:05.976Z"
+  "updatedAt": "2026-11-30T11:16:10.227Z"
 }
