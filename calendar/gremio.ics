@@ -383,10 +383,9 @@ UID:bra-a-r38-gre-mir@futebol.decker.app.br
 DTSTAMP:20261203T003000Z
 DTSTART:20261203T003000Z
 DTEND:20261203T023000Z
-SUMMARY:Grêmio x Mirassol
-DESCRIPTION:Rodada 38 · Brasileirão Série A · Agendado · Local prováv
- el (mandante ainda não confirmou)
+SUMMARY:Grêmio 1x0 Mirassol
+DESCRIPTION:Rodada 38 · Brasileirão Série A · Encerrado
 STATUS:CONFIRMED
-LOCATION:Arena do Grêmio (provável)
+LOCATION:Arena do Grêmio
 END:VEVENT
 END:VCALENDAR
