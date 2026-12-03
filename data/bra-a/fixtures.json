@@ -5558,11 +5558,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "cap",
       "away": "sao",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "espnEventId": "401841338",
-      "venue": null,
-      "attendance": null
+      "venue": "Arena da Baixada",
+      "attendance": 0
     },
     {
       "id": "r38-bah-cam",
@@ -5570,11 +5573,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "bah",
       "away": "cam",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "espnEventId": "401841339",
-      "venue": null,
-      "attendance": null
+      "venue": "Arena Fonte Nova",
+      "attendance": 0
     },
     {
       "id": "r38-bra-flu",
@@ -5582,11 +5588,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "bra",
       "away": "flu",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "espnEventId": "401841344",
-      "venue": null,
-      "attendance": null
+      "venue": "Estádio Municipal Cicero de Souza Marques",
+      "attendance": 0
     },
     {
       "id": "r38-cru-int",
@@ -5594,11 +5603,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "cru",
       "away": "int",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "espnEventId": "401841340",
-      "venue": null,
-      "attendance": null
+      "venue": "Estadio Mineirão",
+      "attendance": 0
     },
     {
       "id": "r38-fla-cha",
@@ -5606,11 +5618,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "fla",
       "away": "cha",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "espnEventId": "401841341",
-      "venue": null,
-      "attendance": null
+      "venue": "Estadio do Maracana",
+      "attendance": 0
     },
     {
       "id": "r38-gre-mir",
@@ -5618,11 +5633,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "gre",
       "away": "mir",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
       "espnEventId": "401841347",
-      "venue": null,
-      "attendance": null
+      "venue": "Arena do Grêmio",
+      "attendance": 0
     },
     {
       "id": "r38-pal-cfc",
@@ -5630,11 +5648,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "pal",
       "away": "cfc",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "espnEventId": "401841343",
-      "venue": null,
-      "attendance": null
+      "venue": "Allianz Parque",
+      "attendance": 0
     },
     {
       "id": "r38-rem-cor",
@@ -5642,11 +5663,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "rem",
       "away": "cor",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
       "espnEventId": "401841345",
-      "venue": null,
-      "attendance": null
+      "venue": "Mangueirão",
+      "attendance": 0
     },
     {
       "id": "r38-san-bot",
@@ -5654,11 +5678,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "san",
       "away": "bot",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "espnEventId": "401841346",
-      "venue": null,
-      "attendance": null
+      "venue": "Estádio Vila Belmiro (Urbano Caldeira)",
+      "attendance": 0
     },
     {
       "id": "r38-vas-vit",
@@ -5666,11 +5693,14 @@
       "date": "2026-12-03T00:30:00Z",
       "home": "vas",
       "away": "vit",
-      "status": "scheduled",
-      "score": null,
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
       "espnEventId": "401841342",
-      "venue": null,
-      "attendance": null
+      "venue": "Estádio São Januário",
+      "attendance": 0
     }
   ]
 }
