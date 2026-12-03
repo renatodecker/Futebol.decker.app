@@ -11501,7 +11501,8 @@
     "nationality": null,
     "apps": 0,
     "goals": 0,
-    "debut": null
+    "debut": null,
+    "active": true
   },
   "p-espn-371432": {
     "fullName": "Phillipe Gabriel",
