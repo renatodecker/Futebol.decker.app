@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:02:08.344Z",
+  "updatedAt": "2026-12-04T17:46:29.983Z",
   "table": [
     {
       "pos": 1,
@@ -283,26 +283,6 @@
     },
     {
       "pos": 15,
-      "team": "gre",
-      "pts": 44,
-      "played": 38,
-      "won": 11,
-      "drawn": 11,
-      "lost": 16,
-      "gf": 42,
-      "ga": 50,
-      "gd": -8,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "zone": null
-    },
-    {
-      "pos": 15,
       "team": "mir",
       "pts": 44,
       "played": 38,
@@ -318,6 +298,26 @@
         "L",
         "W",
         "L"
+      ],
+      "zone": null
+    },
+    {
+      "pos": 16,
+      "team": "gre",
+      "pts": 44,
+      "played": 38,
+      "won": 11,
+      "drawn": 11,
+      "lost": 16,
+      "gf": 42,
+      "ga": 50,
+      "gd": -8,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "W"
       ],
       "zone": null
     },

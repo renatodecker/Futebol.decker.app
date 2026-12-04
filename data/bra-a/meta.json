@@ -1,10 +1,5 @@
 {
-  "lastDailyCron": "2026-12-03T11:02:15.138Z",
-  "liveWindows": [
-    {
-      "start": "2026-12-03T00:15:00.000Z",
-      "end": "2026-12-03T03:30:00.000Z"
-    }
-  ],
+  "lastDailyCron": "2026-12-04T17:46:39.243Z",
+  "liveWindows": [],
   "lastPostMatchCron": "2026-12-04T05:39:35.032Z"
 }
