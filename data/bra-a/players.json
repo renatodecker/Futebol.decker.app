@@ -10,7 +10,7 @@
     "apps": 28,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-181657": {
     "fullName": "Júnior Alonso",
@@ -36,7 +36,7 @@
     "apps": 24,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-245858": {
     "fullName": "Renan Lodi",
@@ -49,7 +49,7 @@
     "apps": 32,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-262111": {
     "fullName": "Alan Franco",
@@ -62,7 +62,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-334382": {
     "fullName": "Victor Hugo",
@@ -75,7 +75,7 @@
     "apps": 29,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-233416": {
     "fullName": "Maycon",
@@ -88,7 +88,7 @@
     "apps": 21,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-268472": {
     "fullName": "Igor Gomes",
@@ -101,7 +101,7 @@
     "apps": 18,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-124068": {
     "fullName": "Hulk",
@@ -114,7 +114,7 @@
     "apps": 18,
     "goals": 6,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-178349": {
     "fullName": "Dudu",
@@ -127,7 +127,7 @@
     "apps": 20,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-158272": {
     "fullName": "Bernard",
@@ -140,7 +140,7 @@
     "apps": 31,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-398946": {
     "fullName": "Hendel Dos Santos",
@@ -153,7 +153,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-319422": {
     "fullName": "Alan Minda",
@@ -166,7 +166,7 @@
     "apps": 20,
     "goals": 2,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-318191": {
     "fullName": "Gabriel Delfim",
@@ -179,7 +179,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-08-29",
-    "active": true
+    "active": false
   },
   "p-espn-304699": {
     "fullName": "Natanael",
@@ -192,7 +192,7 @@
     "apps": 28,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-252197": {
     "fullName": "Tomás Cuello",
@@ -205,7 +205,7 @@
     "apps": 30,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-417570": {
     "fullName": "Mamady Cissé",
@@ -218,7 +218,7 @@
     "apps": 22,
     "goals": 1,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-191995": {
     "fullName": "Vitor Hugo",
@@ -231,7 +231,7 @@
     "apps": 20,
     "goals": 3,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-417569": {
     "fullName": "Kauã Pascini",
@@ -244,7 +244,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-04-02",
-    "active": true
+    "active": false
   },
   "p-espn-205074": {
     "fullName": "Gustavo Scarpa",
@@ -257,7 +257,7 @@
     "apps": 17,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-286703": {
     "fullName": "Reiner",
@@ -270,7 +270,7 @@
     "apps": 24,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-398934": {
     "fullName": "Vitão",
@@ -283,7 +283,7 @@
     "apps": 11,
     "goals": 1,
     "debut": "2026-08-22",
-    "active": true
+    "active": false
   },
   "p-espn-336386": {
     "fullName": "Alexsander",
@@ -296,7 +296,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-276741": {
     "fullName": "Carlos Miguel",
@@ -309,7 +309,7 @@
     "apps": 35,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-252609": {
     "fullName": "Murilo",
@@ -322,7 +322,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-118395": {
     "fullName": "Gustavo Gómez",
@@ -335,7 +335,7 @@
     "apps": 31,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-254007": {
     "fullName": "Joaquín Piquerez",
@@ -348,7 +348,7 @@
     "apps": 17,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-288669": {
     "fullName": "Khellven",
@@ -361,7 +361,7 @@
     "apps": 26,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-289046": {
     "fullName": "Maurício",
@@ -374,7 +374,7 @@
     "apps": 31,
     "goals": 10,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-234016": {
     "fullName": "Marlon Freitas",
@@ -387,7 +387,7 @@
     "apps": 33,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-210143": {
     "fullName": "Andreas Pereira",
@@ -400,7 +400,7 @@
     "apps": 35,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-311743": {
     "fullName": "José Manuel López",
@@ -413,7 +413,7 @@
     "apps": 33,
     "goals": 10,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-301653": {
     "fullName": "Ramón Sosa",
@@ -426,7 +426,7 @@
     "apps": 26,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-382966": {
     "fullName": "Allan Elias",
@@ -465,7 +465,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-02-13",
-    "active": true
+    "active": false
   },
   "p-espn-236321": {
     "fullName": "Raphael Veiga",
@@ -491,7 +491,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-382965": {
     "fullName": "Arthur Gabriel",
@@ -504,7 +504,7 @@
     "apps": 26,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-257050": {
     "fullName": "Bruno Fuchs",
@@ -517,7 +517,7 @@
     "apps": 15,
     "goals": 0,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-402701": {
     "fullName": "Luis Felipe",
@@ -530,7 +530,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-201622": {
     "fullName": "Marcelo Lomba",
@@ -543,7 +543,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-05-31",
-    "active": true
+    "active": false
   },
   "p-espn-109962": {
     "fullName": "Emiliano Martínez",
@@ -556,7 +556,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-329383": {
     "fullName": "Vitor Roque",
@@ -569,7 +569,7 @@
     "apps": 23,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-376480": {
     "fullName": "Luighi Hanri",
@@ -595,7 +595,7 @@
     "apps": 27,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-155156": {
     "fullName": "Gabriel",
@@ -621,7 +621,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-228400": {
     "fullName": "Ze Marcos",
@@ -647,7 +647,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269915": {
     "fullName": "Ramon",
@@ -660,7 +660,7 @@
     "apps": 22,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-315766": {
     "fullName": "Matheusinho",
@@ -673,7 +673,7 @@
     "apps": 16,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269852": {
     "fullName": "Gabriel Baralhas",
@@ -686,7 +686,7 @@
     "apps": 24,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-252315": {
     "fullName": "Caique",
@@ -699,7 +699,7 @@
     "apps": 33,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-229392": {
     "fullName": "Aitor Cantalapiedra",
@@ -725,7 +725,7 @@
     "apps": 35,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-227314": {
     "fullName": "Renato Kayzer",
@@ -738,7 +738,7 @@
     "apps": 29,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-387948": {
     "fullName": "José Breno",
@@ -764,7 +764,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-284450": {
     "fullName": "Jamerson",
@@ -777,7 +777,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-266662": {
     "fullName": "Yuri Sena",
@@ -790,7 +790,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-266676": {
     "fullName": "Luan Cândido",
@@ -803,7 +803,7 @@
     "apps": 27,
     "goals": 0,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-141626": {
     "fullName": "Osvaldo",
@@ -842,7 +842,7 @@
     "apps": 3,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-318174": {
     "fullName": "Nathan",
@@ -855,7 +855,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-256044": {
     "fullName": "Erick",
@@ -868,7 +868,7 @@
     "apps": 36,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-203887": {
     "fullName": "Neris",
@@ -965,7 +965,7 @@
     "fullName": "Yago Pikachu",
     "shirtName": "Y. Pikachu",
     "team": "rem",
-    "position": "D",
+    "position": "M",
     "jersey": 22,
     "birthdate": "1992-06-05",
     "nationality": "BRA",
@@ -1186,7 +1186,7 @@
     "fullName": "Victor Gabriel",
     "shirtName": "Victor Gabriel",
     "team": "int",
-    "position": "M",
+    "position": "D",
     "jersey": 41,
     "birthdate": "2004-04-28",
     "nationality": "BRA",
@@ -1199,7 +1199,7 @@
     "fullName": "Bruno Gomes",
     "shirtName": "B. Gomes",
     "team": "int",
-    "position": "D",
+    "position": "M",
     "jersey": 15,
     "birthdate": "2001-04-04",
     "nationality": "BRA",
@@ -1212,7 +1212,7 @@
     "fullName": "Ronaldo",
     "shirtName": "Ronaldo",
     "team": "int",
-    "position": "D",
+    "position": "M",
     "jersey": 16,
     "birthdate": "1996-10-23",
     "nationality": "BRA",
@@ -1238,7 +1238,7 @@
     "fullName": "Alexander Bernabei",
     "shirtName": "A. Bernabei",
     "team": "int",
-    "position": "A",
+    "position": "D",
     "jersey": 26,
     "birthdate": "2000-09-24",
     "nationality": "ARG",
@@ -1277,7 +1277,7 @@
     "fullName": "Alan Patrick",
     "shirtName": "Alan Patrick",
     "team": "int",
-    "position": "A",
+    "position": "M",
     "jersey": 10,
     "birthdate": "1991-05-13",
     "nationality": "BRA",
@@ -1407,7 +1407,7 @@
     "fullName": "Allex",
     "shirtName": "Allex",
     "team": "int",
-    "position": "D",
+    "position": "M",
     "jersey": 31,
     "birthdate": "2006-05-04",
     "nationality": "BRA",
@@ -1420,7 +1420,7 @@
     "fullName": "Brian Aguirre",
     "shirtName": "B. Aguirre",
     "team": "int",
-    "position": "M",
+    "position": "D",
     "jersey": 35,
     "birthdate": "2000-07-28",
     "nationality": "ARG",
@@ -1466,7 +1466,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-270242": {
     "fullName": "Juan Felipe Aguirre",
@@ -1479,7 +1479,7 @@
     "apps": 32,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-381170": {
     "fullName": "Arthur Dias",
@@ -1492,7 +1492,7 @@
     "apps": 32,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-192080": {
     "fullName": "Carlos Terán",
@@ -1505,7 +1505,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-338881": {
     "fullName": "Leonardo Derik",
@@ -1518,7 +1518,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-287688": {
     "fullName": "Gastón Benavídez",
@@ -1531,7 +1531,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-94976": {
     "fullName": "Juan Portilla",
@@ -1544,7 +1544,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-296574": {
     "fullName": "Bruno Zapelli",
@@ -1557,7 +1557,7 @@
     "apps": 27,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-274442": {
     "fullName": "Julimar",
@@ -1583,7 +1583,7 @@
     "apps": 38,
     "goals": 7,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-268476": {
     "fullName": "Kevin Viveros",
@@ -1596,7 +1596,7 @@
     "apps": 32,
     "goals": 21,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-200660": {
     "fullName": "Léo",
@@ -1609,7 +1609,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-361454": {
     "fullName": "Gilberto Junior",
@@ -1622,7 +1622,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-03-22",
-    "active": true
+    "active": false
   },
   "p-espn-218924": {
     "fullName": "Luiz Fernando",
@@ -1648,7 +1648,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-309499": {
     "fullName": "Lucas Esquivel",
@@ -1661,7 +1661,7 @@
     "apps": 28,
     "goals": 2,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-382858": {
     "fullName": "Diogo Riquelme",
@@ -1674,7 +1674,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-322655": {
     "fullName": "Mycael",
@@ -1687,7 +1687,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-173351": {
     "fullName": "Jádson",
@@ -1700,7 +1700,7 @@
     "apps": 31,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-380327": {
     "fullName": "Leozinho",
@@ -1713,7 +1713,7 @@
     "apps": 24,
     "goals": 6,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-361357": {
     "fullName": "Eduardo",
@@ -1726,7 +1726,7 @@
     "apps": 25,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-361359": {
     "fullName": "João Cruz",
@@ -1739,7 +1739,7 @@
     "apps": 31,
     "goals": 2,
     "debut": "2026-02-19",
-    "active": true
+    "active": false
   },
   "p-espn-224731": {
     "fullName": "Raul",
@@ -1765,7 +1765,7 @@
     "apps": 20,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-124025": {
     "fullName": "Maicon",
@@ -1778,7 +1778,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-319507": {
     "fullName": "Tiago",
@@ -1791,7 +1791,7 @@
     "apps": 33,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-186589": {
     "fullName": "Willian",
@@ -1817,7 +1817,7 @@
     "apps": 34,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-200826": {
     "fullName": "Tinga",
@@ -1830,7 +1830,7 @@
     "apps": 26,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-128368": {
     "fullName": "Sebastián Gómez",
@@ -1843,7 +1843,7 @@
     "apps": 33,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-150215": {
     "fullName": "Josué Pesqueira",
@@ -1856,7 +1856,7 @@
     "apps": 35,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-333306": {
     "fullName": "Joaquín Lavega",
@@ -1869,7 +1869,7 @@
     "apps": 34,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-360137": {
     "fullName": "Lucas Ronier",
@@ -1882,7 +1882,7 @@
     "apps": 18,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-216846": {
     "fullName": "Pedro Rocha",
@@ -1895,7 +1895,7 @@
     "apps": 37,
     "goals": 9,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-385164": {
     "fullName": "Felipe Guimarães Da Silva",
@@ -1921,7 +1921,7 @@
     "apps": 12,
     "goals": 1,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-334277": {
     "fullName": "Benassi",
@@ -1934,7 +1934,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-201942": {
     "fullName": "Fernando Sobral",
@@ -1973,7 +1973,7 @@
     "apps": 34,
     "goals": 10,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-188143": {
     "fullName": "Thiago Santos",
@@ -1986,7 +1986,7 @@
     "apps": 29,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269848": {
     "fullName": "Wallison Luiz",
@@ -1999,7 +1999,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-256018": {
     "fullName": "Jacy Maranhão",
@@ -2012,7 +2012,7 @@
     "apps": 33,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-364877": {
     "fullName": "Jean Gabriel Silveira",
@@ -2038,7 +2038,7 @@
     "apps": 31,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-155268": {
     "fullName": "Rodrigo Moledo",
@@ -2051,7 +2051,7 @@
     "apps": 10,
     "goals": 3,
     "debut": "2026-05-09",
-    "active": true
+    "active": false
   },
   "p-espn-239368": {
     "fullName": "Cleiton",
@@ -2064,7 +2064,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-334375": {
     "fullName": "Gustavo Marques",
@@ -2077,7 +2077,7 @@
     "apps": 33,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-257335": {
     "fullName": "Alix Vinicius",
@@ -2090,7 +2090,7 @@
     "apps": 28,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-229555": {
     "fullName": "Juninho Capixaba",
@@ -2103,7 +2103,7 @@
     "apps": 34,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-311087": {
     "fullName": "José Hurtado",
@@ -2116,7 +2116,7 @@
     "apps": 17,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-171993": {
     "fullName": "Gabriel",
@@ -2129,7 +2129,7 @@
     "apps": 23,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-357358": {
     "fullName": "Gustavinho",
@@ -2142,7 +2142,7 @@
     "apps": 20,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-225538": {
     "fullName": "Matheus Fernandes",
@@ -2155,7 +2155,7 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-199680": {
     "fullName": "Eduardo Sasha",
@@ -2168,7 +2168,7 @@
     "apps": 29,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-333314": {
     "fullName": "Henry Mosquera",
@@ -2181,7 +2181,7 @@
     "apps": 28,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-248584": {
     "fullName": "Lucas Barbosa",
@@ -2194,7 +2194,7 @@
     "apps": 35,
     "goals": 8,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-202485": {
     "fullName": "Pedro Henrique",
@@ -2220,7 +2220,7 @@
     "apps": 29,
     "goals": 1,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-253486": {
     "fullName": "Agustín Sant'Anna",
@@ -2233,7 +2233,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-317370": {
     "fullName": "Ignacio Sosa",
@@ -2246,7 +2246,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-307934": {
     "fullName": "Fabinho",
@@ -2259,7 +2259,7 @@
     "apps": 22,
     "goals": 0,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-296900": {
     "fullName": "Eduardo Santos",
@@ -2272,7 +2272,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-145092": {
     "fullName": "Tiago Volpi",
@@ -2285,7 +2285,7 @@
     "apps": 30,
     "goals": 2,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-383987": {
     "fullName": "Vinicinho",
@@ -2298,7 +2298,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-361621": {
     "fullName": "Marcelinho Braz",
@@ -2311,7 +2311,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-267902": {
     "fullName": "Fernando",
@@ -2324,7 +2324,7 @@
     "apps": 23,
     "goals": 3,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-407650": {
     "fullName": "Caue Nascimento Santos",
@@ -2337,7 +2337,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-398850": {
     "fullName": "Davi Gomes",
@@ -2350,7 +2350,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-158382": {
     "fullName": "Fábio",
@@ -2363,7 +2363,7 @@
     "apps": 37,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-276023": {
     "fullName": "Juan Freytes",
@@ -2376,7 +2376,7 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-384032": {
     "fullName": "Jemmes",
@@ -2389,7 +2389,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-173588": {
     "fullName": "René",
@@ -2402,7 +2402,7 @@
     "apps": 27,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-146162": {
     "fullName": "Samuel Xavier",
@@ -2415,7 +2415,7 @@
     "apps": 20,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-199958": {
     "fullName": "Luciano Acosta",
@@ -2428,7 +2428,7 @@
     "apps": 32,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-307946": {
     "fullName": "Martinelli",
@@ -2441,7 +2441,7 @@
     "apps": 26,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-238342": {
     "fullName": "Nonato",
@@ -2454,7 +2454,7 @@
     "apps": 24,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-312741": {
     "fullName": "John Kennedy",
@@ -2467,7 +2467,7 @@
     "apps": 18,
     "goals": 9,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-287633": {
     "fullName": "Kevin Serna",
@@ -2480,7 +2480,7 @@
     "apps": 37,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-241466": {
     "fullName": "Agustín Canobbio",
@@ -2493,7 +2493,7 @@
     "apps": 28,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-222955": {
     "fullName": "Lima",
@@ -2506,7 +2506,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-207269": {
     "fullName": "Guilherme Arana",
@@ -2519,7 +2519,7 @@
     "apps": 22,
     "goals": 1,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-281559": {
     "fullName": "Ignácio",
@@ -2532,7 +2532,7 @@
     "apps": 22,
     "goals": 3,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-177219": {
     "fullName": "Jefferson Savarino",
@@ -2545,7 +2545,7 @@
     "apps": 27,
     "goals": 7,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-285201": {
     "fullName": "Santiago Moreno",
@@ -2571,7 +2571,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-12-03",
-    "active": true
+    "active": false
   },
   "p-espn-212879": {
     "fullName": "Igor Rabello",
@@ -2584,7 +2584,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-07-30",
-    "active": true
+    "active": false
   },
   "p-espn-175902": {
     "fullName": "Ganso",
@@ -2597,7 +2597,7 @@
     "apps": 29,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-201547": {
     "fullName": "Otávio",
@@ -2610,7 +2610,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-167845": {
     "fullName": "Everaldo",
@@ -2623,7 +2623,7 @@
     "apps": 18,
     "goals": 4,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-359912": {
     "fullName": "Facundo Bernal",
@@ -2649,7 +2649,7 @@
     "apps": 23,
     "goals": 1,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-198983": {
     "fullName": "Weverton",
@@ -2662,7 +2662,7 @@
     "apps": 35,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-286201": {
     "fullName": "Wagner Leonardo",
@@ -2675,7 +2675,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-314603": {
     "fullName": "Gustavo Martins",
@@ -2688,7 +2688,7 @@
     "apps": 27,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-229121": {
     "fullName": "Marlon",
@@ -2701,7 +2701,7 @@
     "apps": 18,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-213260": {
     "fullName": "João Pedro",
@@ -2714,7 +2714,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-196849": {
     "fullName": "Edenilson",
@@ -2740,7 +2740,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-213879": {
     "fullName": "Dodi",
@@ -2753,7 +2753,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-252576": {
     "fullName": "Carlos Vinícius",
@@ -2766,7 +2766,7 @@
     "apps": 36,
     "goals": 11,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269079": {
     "fullName": "Francis Amuzu",
@@ -2779,7 +2779,7 @@
     "apps": 33,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-287664": {
     "fullName": "Mateus Tetê",
@@ -2792,7 +2792,7 @@
     "apps": 28,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-178487": {
     "fullName": "Willian",
@@ -2844,7 +2844,7 @@
     "apps": 33,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-185994": {
     "fullName": "Marcos Rocha",
@@ -2857,7 +2857,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-364156": {
     "fullName": "Viery",
@@ -2883,7 +2883,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-286714": {
     "fullName": "José Enamorado",
@@ -2896,7 +2896,7 @@
     "apps": 31,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-361901": {
     "fullName": "André Henrique",
@@ -2922,7 +2922,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-03-13",
-    "active": true
+    "active": false
   },
   "p-espn-397420": {
     "fullName": "Tiaguinho",
@@ -2935,7 +2935,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-10",
-    "active": true
+    "active": false
   },
   "p-espn-303030": {
     "fullName": "Erick Noriega",
@@ -2948,7 +2948,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-134627": {
     "fullName": "Léo",
@@ -2961,7 +2961,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-319649": {
     "fullName": "Eduardo Doma",
@@ -3045,7 +3045,7 @@
     "fullName": "Giovanni Augusto",
     "shirtName": "Giovanni Augusto",
     "team": "cha",
-    "position": "A",
+    "position": "M",
     "jersey": 10,
     "birthdate": "1989-09-05",
     "nationality": "BRA",
@@ -3058,7 +3058,7 @@
     "fullName": "Rafael Cavalheira",
     "shirtName": "R. Cavalheira",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 99,
     "birthdate": "1999-05-26",
     "nationality": "BRA",
@@ -3084,7 +3084,7 @@
     "fullName": "Marcinho",
     "shirtName": "Marcinho",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 7,
     "birthdate": "1995-06-08",
     "nationality": "BRA",
@@ -3110,7 +3110,7 @@
     "fullName": "Yannick Bolasie",
     "shirtName": "Y. Bolasie",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 11,
     "birthdate": "1989-05-24",
     "nationality": "CON",
@@ -3260,7 +3260,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-198546": {
     "fullName": "Luan Peres",
@@ -3273,7 +3273,7 @@
     "apps": 32,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-265974": {
     "fullName": "Alexis Duarte",
@@ -3299,7 +3299,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-235894": {
     "fullName": "Igor",
@@ -3312,7 +3312,7 @@
     "apps": 23,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-196856": {
     "fullName": "João Schmidt",
@@ -3325,7 +3325,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-201660": {
     "fullName": "Zé Rafael",
@@ -3351,7 +3351,7 @@
     "apps": 14,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-292041": {
     "fullName": "Lautaro Díaz",
@@ -3377,7 +3377,7 @@
     "apps": 11,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-154853": {
     "fullName": "Gustavo Caballero",
@@ -3390,7 +3390,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269813": {
     "fullName": "Benjamín Rollheiser",
@@ -3403,7 +3403,7 @@
     "apps": 32,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-386311": {
     "fullName": "Mateus Xavier",
@@ -3416,7 +3416,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-02",
-    "active": true
+    "active": false
   },
   "p-espn-236353": {
     "fullName": "Gonzalo Escobar",
@@ -3429,7 +3429,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-371527": {
     "fullName": "João Pedro Chermont",
@@ -3455,7 +3455,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-322630": {
     "fullName": "Diogenes",
@@ -3468,7 +3468,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-04-25",
-    "active": true
+    "active": false
   },
   "p-espn-279454": {
     "fullName": "Álvaro Barreal",
@@ -3481,7 +3481,7 @@
     "apps": 29,
     "goals": 5,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-231850": {
     "fullName": "Joao Basso",
@@ -3520,7 +3520,7 @@
     "apps": 33,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-131245": {
     "fullName": "Tomás Rincón",
@@ -3559,7 +3559,7 @@
     "apps": 34,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-168981": {
     "fullName": "Gustavo Henrique",
@@ -3572,7 +3572,7 @@
     "apps": 33,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-236099": {
     "fullName": "Raniele",
@@ -3585,7 +3585,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-192226": {
     "fullName": "Gabriel Paulista",
@@ -3598,7 +3598,7 @@
     "apps": 23,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-338898": {
     "fullName": "Breno Bidon",
@@ -3611,7 +3611,7 @@
     "apps": 35,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-148189": {
     "fullName": "André Carrillo",
@@ -3624,7 +3624,7 @@
     "apps": 26,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-270562": {
     "fullName": "Rodrigo Garro",
@@ -3637,7 +3637,7 @@
     "apps": 34,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-287774": {
     "fullName": "Matheus Bidu",
@@ -3650,7 +3650,7 @@
     "apps": 32,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-272533": {
     "fullName": "Mateuzinho",
@@ -3663,7 +3663,7 @@
     "apps": 32,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-159255": {
     "fullName": "Memphis Depay",
@@ -3676,7 +3676,7 @@
     "apps": 18,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-266666": {
     "fullName": "Yuri Alberto",
@@ -3689,7 +3689,7 @@
     "apps": 25,
     "goals": 6,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-409662": {
     "fullName": "André",
@@ -3702,7 +3702,7 @@
     "apps": 26,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-382959": {
     "fullName": "Gui Negão",
@@ -3715,7 +3715,7 @@
     "apps": 15,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-361467": {
     "fullName": "Kayke Ferrari",
@@ -3728,7 +3728,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-234070": {
     "fullName": "Pedro Raúl",
@@ -3741,7 +3741,7 @@
     "apps": 17,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-171652": {
     "fullName": "Vitinho",
@@ -3754,7 +3754,7 @@
     "apps": 16,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-359849": {
     "fullName": "Pedro Milans",
@@ -3767,7 +3767,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-382944": {
     "fullName": "Dieguinho",
@@ -3780,7 +3780,7 @@
     "apps": 19,
     "goals": 1,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-361463": {
     "fullName": "Felipe Longo",
@@ -3793,7 +3793,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-194090": {
     "fullName": "André Ramalho",
@@ -3806,7 +3806,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-02-19",
-    "active": true
+    "active": false
   },
   "p-espn-240557": {
     "fullName": "Charles",
@@ -3819,7 +3819,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-303591": {
     "fullName": "Hugo",
@@ -3832,7 +3832,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-12-03",
-    "active": true
+    "active": false
   },
   "p-espn-216098": {
     "fullName": "Matheus Pereira",
@@ -3858,7 +3858,7 @@
     "apps": 29,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-82782": {
     "fullName": "Santiago Ramos",
@@ -3884,7 +3884,7 @@
     "apps": 31,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-304757": {
     "fullName": "Luciano Juba",
@@ -3897,7 +3897,7 @@
     "apps": 34,
     "goals": 11,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-198761": {
     "fullName": "Gilberto",
@@ -3910,7 +3910,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-07-23",
-    "active": true
+    "active": false
   },
   "p-espn-285757": {
     "fullName": "Nicolás Acevedo",
@@ -3923,7 +3923,7 @@
     "apps": 33,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269910": {
     "fullName": "Jean Lucas",
@@ -3936,7 +3936,7 @@
     "apps": 33,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-199017": {
     "fullName": "Éverton Ribeiro",
@@ -3949,7 +3949,7 @@
     "apps": 27,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-198360": {
     "fullName": "Willian José",
@@ -3962,7 +3962,7 @@
     "apps": 24,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-333907": {
     "fullName": "Erick Pulga",
@@ -3975,7 +3975,7 @@
     "apps": 37,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-269675": {
     "fullName": "Ademir",
@@ -3988,7 +3988,7 @@
     "apps": 31,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-381149": {
     "fullName": "Román Gómez",
@@ -4001,7 +4001,7 @@
     "apps": 20,
     "goals": 1,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-299932": {
     "fullName": "Caio Alexandre",
@@ -4014,7 +4014,7 @@
     "apps": 26,
     "goals": 0,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-124439": {
     "fullName": "Cristian Olivera",
@@ -4027,7 +4027,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-253796": {
     "fullName": "Erick",
@@ -4040,7 +4040,7 @@
     "apps": 30,
     "goals": 4,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-198561": {
     "fullName": "João Paulo",
@@ -4053,7 +4053,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400315": {
     "fullName": "Dell",
@@ -4066,7 +4066,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-266664": {
     "fullName": "Rodrigo Nestor",
@@ -4079,7 +4079,7 @@
     "apps": 31,
     "goals": 3,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-336604": {
     "fullName": "Gabriel Xavier",
@@ -4105,7 +4105,7 @@
     "apps": 15,
     "goals": 1,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-407479": {
     "fullName": "Kaue Furquim",
@@ -4118,7 +4118,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-252973": {
     "fullName": "Kanu",
@@ -4131,7 +4131,7 @@
     "apps": 12,
     "goals": 1,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-227241": {
     "fullName": "Michel Araújo",
@@ -4144,7 +4144,7 @@
     "apps": 24,
     "goals": 1,
     "debut": "2026-01-28",
-    "active": true
+    "active": false
   },
   "p-espn-199013": {
     "fullName": "Rafael",
@@ -4157,7 +4157,7 @@
     "apps": 35,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-201531": {
     "fullName": "Robert Arboleda",
@@ -4170,7 +4170,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-285010": {
     "fullName": "Sabino",
@@ -4183,7 +4183,7 @@
     "apps": 24,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-228493": {
     "fullName": "Alan Franco",
@@ -4209,7 +4209,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-399078": {
     "fullName": "Maik",
@@ -4235,7 +4235,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-266282": {
     "fullName": "Marcos Antonio",
@@ -4248,7 +4248,7 @@
     "apps": 26,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-301516": {
     "fullName": "Damián Bobadilla",
@@ -4261,7 +4261,7 @@
     "apps": 25,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-162558": {
     "fullName": "Jonathan Calleri",
@@ -4274,7 +4274,7 @@
     "apps": 31,
     "goals": 12,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-190483": {
     "fullName": "Luciano",
@@ -4287,7 +4287,7 @@
     "apps": 29,
     "goals": 9,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-129722": {
     "fullName": "Cédric",
@@ -4300,7 +4300,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-319168": {
     "fullName": "Pablo Maia",
@@ -4313,7 +4313,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-245291": {
     "fullName": "Nahuel Ferraresi",
@@ -4339,7 +4339,7 @@
     "apps": 25,
     "goals": 4,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-196855": {
     "fullName": "Rafael Tolói",
@@ -4352,7 +4352,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-130711": {
     "fullName": "Lucas Moura",
@@ -4365,7 +4365,7 @@
     "apps": 15,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-199065": {
     "fullName": "Wendell",
@@ -4378,7 +4378,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-297128": {
     "fullName": "Gonzalo Tapia",
@@ -4404,7 +4404,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-173630": {
     "fullName": "Dória",
@@ -4430,7 +4430,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-04-11",
-    "active": true
+    "active": false
   },
   "p-espn-215961": {
     "fullName": "Carlos Coronel",
@@ -4443,7 +4443,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-215388": {
     "fullName": "Agustín Rossi",
@@ -4456,7 +4456,7 @@
     "apps": 36,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-145405": {
     "fullName": "Léo Pereira",
@@ -4469,7 +4469,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-252316": {
     "fullName": "Léo Ortiz",
@@ -4482,7 +4482,7 @@
     "apps": 32,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-125514": {
     "fullName": "Alex Sandro",
@@ -4495,7 +4495,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-188368": {
     "fullName": "Guillermo Varela",
@@ -4508,7 +4508,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-208700": {
     "fullName": "Jorge Carrascal",
@@ -4521,7 +4521,7 @@
     "apps": 30,
     "goals": 7,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-202533": {
     "fullName": "Erick Pulgar",
@@ -4534,7 +4534,7 @@
     "apps": 26,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-334752": {
     "fullName": "Evertton",
@@ -4547,7 +4547,7 @@
     "apps": 20,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-235017": {
     "fullName": "Pedro",
@@ -4560,7 +4560,7 @@
     "apps": 37,
     "goals": 21,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-198940": {
     "fullName": "Everton",
@@ -4573,7 +4573,7 @@
     "apps": 11,
     "goals": 3,
     "debut": "2026-09-13",
-    "active": true
+    "active": false
   },
   "p-espn-277352": {
     "fullName": "Gonzalo Plata",
@@ -4586,7 +4586,7 @@
     "apps": 23,
     "goals": 4,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-165778": {
     "fullName": "Jorginho",
@@ -4599,7 +4599,7 @@
     "apps": 30,
     "goals": 4,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-379497": {
     "fullName": "Guilherme Gomes",
@@ -4625,7 +4625,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-03-14",
-    "active": true
+    "active": false
   },
   "p-espn-402703": {
     "fullName": "Douglas Telles",
@@ -4638,7 +4638,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-357115": {
     "fullName": "Daniel Sales",
@@ -4651,7 +4651,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-201683": {
     "fullName": "Bruno Henrique",
@@ -4664,7 +4664,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-203077": {
     "fullName": "Ayrton Lucas",
@@ -4677,7 +4677,7 @@
     "apps": 22,
     "goals": 0,
     "debut": "2026-03-14",
-    "active": true
+    "active": false
   },
   "p-espn-278802": {
     "fullName": "Andrew",
@@ -4690,7 +4690,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-29",
-    "active": true
+    "active": false
   },
   "p-espn-179767": {
     "fullName": "Giorgian de Arrascaeta",
@@ -4703,7 +4703,7 @@
     "apps": 27,
     "goals": 4,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-398646": {
     "fullName": "Pablo Lucio",
@@ -4716,7 +4716,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-253937": {
     "fullName": "Samuel Lino",
@@ -4729,7 +4729,7 @@
     "apps": 36,
     "goals": 14,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-246844": {
     "fullName": "Emerson Royal",
@@ -4742,7 +4742,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-196851": {
     "fullName": "Walter",
@@ -4755,7 +4755,7 @@
     "apps": 33,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-270797": {
     "fullName": "Willian Machado",
@@ -4768,7 +4768,7 @@
     "apps": 29,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-250899": {
     "fullName": "João Victor",
@@ -4781,7 +4781,7 @@
     "apps": 35,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-115379": {
     "fullName": "Reinaldo",
@@ -4794,7 +4794,7 @@
     "apps": 34,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-299967": {
     "fullName": "Igor Marques",
@@ -4807,7 +4807,7 @@
     "apps": 33,
     "goals": 4,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-203715": {
     "fullName": "Neto Moura",
@@ -4820,7 +4820,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-174782": {
     "fullName": "Carlos Eduardo",
@@ -4833,7 +4833,7 @@
     "apps": 53,
     "goals": 9,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-218931": {
     "fullName": "Yuri",
@@ -4859,7 +4859,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-04-12",
-    "active": true
+    "active": false
   },
   "p-espn-250388": {
     "fullName": "Alesson",
@@ -4872,7 +4872,7 @@
     "apps": 34,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-153646": {
     "fullName": "Negueba",
@@ -4885,7 +4885,7 @@
     "apps": 9,
     "goals": 2,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-325101": {
     "fullName": "Denilson",
@@ -4898,7 +4898,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-214192": {
     "fullName": "Everton",
@@ -4924,13 +4924,13 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-254464": {
     "fullName": "Antonio Galeano",
     "shirtName": "A. Galeano",
     "team": "rem",
-    "position": "D",
+    "position": "A",
     "jersey": 21,
     "birthdate": "2000-03-22",
     "nationality": "PAR",
@@ -4950,7 +4950,7 @@
     "apps": 26,
     "goals": 1,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-236882": {
     "fullName": "Rodrigues",
@@ -5015,7 +5015,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-218895": {
     "fullName": "Luiz Otávio",
@@ -5041,7 +5041,7 @@
     "apps": 38,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-337099": {
     "fullName": "Robert",
@@ -5054,7 +5054,7 @@
     "apps": 35,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-235940": {
     "fullName": "Carlos Cuesta",
@@ -5067,7 +5067,7 @@
     "apps": 16,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-287862": {
     "fullName": "Lucas Piton",
@@ -5080,7 +5080,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-43711": {
     "fullName": "José Luis Rodríguez",
@@ -5093,7 +5093,7 @@
     "apps": 29,
     "goals": 3,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-130372": {
     "fullName": "Philippe Coutinho",
@@ -5106,7 +5106,7 @@
     "apps": 11,
     "goals": 2,
     "debut": "2026-10-02",
-    "active": true
+    "active": false
   },
   "p-espn-201717": {
     "fullName": "Thiago Mendes",
@@ -5119,7 +5119,7 @@
     "apps": 34,
     "goals": 7,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-357720": {
     "fullName": "Cauan Barros",
@@ -5132,7 +5132,7 @@
     "apps": 19,
     "goals": 3,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-334065": {
     "fullName": "Johan Rojas",
@@ -5145,7 +5145,7 @@
     "apps": 18,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-330924": {
     "fullName": "Andrés Gómez",
@@ -5158,7 +5158,7 @@
     "apps": 32,
     "goals": 5,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-323815": {
     "fullName": "Nuno Moreira",
@@ -5171,7 +5171,7 @@
     "apps": 23,
     "goals": 1,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-252052": {
     "fullName": "Daniel Fuzato",
@@ -5184,7 +5184,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-198302": {
     "fullName": "Tchê Tchê",
@@ -5197,7 +5197,7 @@
     "apps": 23,
     "goals": 2,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-198108": {
     "fullName": "Victor Luis",
@@ -5210,7 +5210,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-379268": {
     "fullName": "JP",
@@ -5236,7 +5236,7 @@
     "apps": 26,
     "goals": 4,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-402620": {
     "fullName": "Andrey Fernandes",
@@ -5249,7 +5249,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-379581": {
     "fullName": "Guilherme Estrella",
@@ -5262,7 +5262,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-318087": {
     "fullName": "Matheus França",
@@ -5314,7 +5314,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-417751": {
     "fullName": "João Vitor",
@@ -5327,7 +5327,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-01-29",
-    "active": true
+    "active": false
   },
   "p-espn-138398": {
     "fullName": "Neto",
@@ -5353,7 +5353,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-222631": {
     "fullName": "Alexander Barboza",
@@ -5366,7 +5366,7 @@
     "apps": 13,
     "goals": 1,
     "debut": "2026-07-22",
-    "active": true
+    "active": false
   },
   "p-espn-359977": {
     "fullName": "Mateo Ponte",
@@ -5476,7 +5476,7 @@
     "fullName": "José Kadir",
     "shirtName": "J. Kadir",
     "team": "bot",
-    "position": "M",
+    "position": "A",
     "jersey": 37,
     "birthdate": "2007-07-18",
     "nationality": "PAN",
@@ -5554,7 +5554,7 @@
     "fullName": "Matheus Martins",
     "shirtName": "M. Martins",
     "team": "bot",
-    "position": "M",
+    "position": "A",
     "jersey": 11,
     "birthdate": "2003-07-16",
     "nationality": "BRA",
@@ -5626,7 +5626,7 @@
     "apps": 25,
     "goals": 3,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-108347": {
     "fullName": "Cássio",
@@ -5639,7 +5639,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-363020": {
     "fullName": "Jonathan Jesus",
@@ -5652,7 +5652,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-236111": {
     "fullName": "Fabrício Bruno",
@@ -5665,7 +5665,7 @@
     "apps": 33,
     "goals": 1,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-317233": {
     "fullName": "Kaiki",
@@ -5691,7 +5691,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-108103": {
     "fullName": "Lucas Silva",
@@ -5704,7 +5704,7 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-77577": {
     "fullName": "Lucas Romero",
@@ -5717,7 +5717,7 @@
     "apps": 25,
     "goals": 2,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-280978": {
     "fullName": "Kaio Jorge",
@@ -5730,7 +5730,7 @@
     "apps": 30,
     "goals": 16,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-11632": {
     "fullName": "Wanderson",
@@ -5743,7 +5743,7 @@
     "apps": 20,
     "goals": 2,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-210135": {
     "fullName": "Gerson",
@@ -5756,7 +5756,7 @@
     "apps": 33,
     "goals": 0,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-371534": {
     "fullName": "Keny Arroyo",
@@ -5769,7 +5769,7 @@
     "apps": 29,
     "goals": 4,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-287788": {
     "fullName": "Christian",
@@ -5795,7 +5795,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-05-03",
-    "active": true
+    "active": false
   },
   "p-espn-286558": {
     "fullName": "João Marcelo",
@@ -5808,7 +5808,7 @@
     "apps": 17,
     "goals": 2,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-400136": {
     "fullName": "Janderson",
@@ -5847,7 +5847,7 @@
     "apps": 11,
     "goals": 1,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-358337": {
     "fullName": "João Wellington",
@@ -5860,7 +5860,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-268221": {
     "fullName": "Matheus Henrique",
@@ -5873,7 +5873,7 @@
     "apps": 35,
     "goals": 1,
     "debut": "2026-01-30",
-    "active": true
+    "active": false
   },
   "p-espn-370814": {
     "fullName": "Neyser Villareal",
@@ -5886,7 +5886,7 @@
     "apps": 17,
     "goals": 3,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-212077": {
     "fullName": "William",
@@ -5899,7 +5899,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-02-06",
-    "active": true
+    "active": false
   },
   "p-espn-205444": {
     "fullName": "Chico",
@@ -5925,7 +5925,7 @@
     "apps": 15,
     "goals": 0,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-234715": {
     "fullName": "Lucas Paquetá",
@@ -5938,7 +5938,7 @@
     "apps": 25,
     "goals": 6,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-358167": {
     "fullName": "Wallace Yan",
@@ -5951,7 +5951,7 @@
     "apps": 12,
     "goals": 3,
     "debut": "2026-09-05",
-    "active": true
+    "active": false
   },
   "p-espn-270260": {
     "fullName": "Alerrando",
@@ -6016,7 +6016,7 @@
     "apps": 18,
     "goals": 2,
     "debut": "2026-03-13",
-    "active": true
+    "active": false
   },
   "p-espn-335360": {
     "fullName": "José Herrera",
@@ -6029,7 +6029,7 @@
     "apps": 33,
     "goals": 2,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-287035": {
     "fullName": "Isidro Pitta",
@@ -6042,7 +6042,7 @@
     "apps": 33,
     "goals": 5,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-256560": {
     "fullName": "Ángelo Preciado",
@@ -6055,7 +6055,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-357697": {
     "fullName": "Iván Román",
@@ -6081,7 +6081,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-286532": {
     "fullName": "Leonel Picco",
@@ -6100,7 +6100,7 @@
     "fullName": "Vitor Bueno",
     "shirtName": "V. Bueno",
     "team": "rem",
-    "position": "M",
+    "position": "A",
     "jersey": 15,
     "birthdate": "1994-09-05",
     "nationality": "BRA",
@@ -6211,7 +6211,7 @@
     "apps": 16,
     "goals": 0,
     "debut": "2026-05-23",
-    "active": true
+    "active": false
   },
   "p-espn-233888": {
     "fullName": "Lucas Oliveira",
@@ -6224,7 +6224,7 @@
     "apps": 16,
     "goals": 1,
     "debut": "2026-04-05",
-    "active": true
+    "active": false
   },
   "p-espn-234447": {
     "fullName": "Adonis Frias",
@@ -6263,7 +6263,7 @@
     "apps": 31,
     "goals": 1,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-182522": {
     "fullName": "Gabriel Barbosa",
@@ -6276,7 +6276,7 @@
     "apps": 30,
     "goals": 16,
     "debut": "2026-02-04",
-    "active": true
+    "active": false
   },
   "p-espn-202374": {
     "fullName": "Tiquinho Soares",
@@ -6315,7 +6315,7 @@
     "apps": 31,
     "goals": 0,
     "debut": "2026-02-13",
-    "active": true
+    "active": false
   },
   "p-espn-227737": {
     "fullName": "Bruno Rodrigues",
@@ -6328,7 +6328,7 @@
     "apps": 23,
     "goals": 2,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-383898": {
     "fullName": "Pablo",
@@ -6354,7 +6354,7 @@
     "apps": 31,
     "goals": 1,
     "debut": "2026-02-11",
-    "active": true
+    "active": false
   },
   "p-espn-387547": {
     "fullName": "Luis Miguel Borges De Paula",
@@ -6380,7 +6380,7 @@
     "apps": 14,
     "goals": 1,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-307659": {
     "fullName": "Miguel Monsalve",
@@ -6406,7 +6406,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-411889": {
     "fullName": "Gabriel Da Silva Abdias",
@@ -6445,7 +6445,7 @@
     "apps": 19,
     "goals": 3,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-217415": {
     "fullName": "Julio Cesar",
@@ -6471,7 +6471,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-05-23",
-    "active": true
+    "active": false
   },
   "p-espn-371529": {
     "fullName": "Matheus Reis",
@@ -6484,7 +6484,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-257744": {
     "fullName": "Brenner",
@@ -6497,7 +6497,7 @@
     "apps": 24,
     "goals": 1,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-312657": {
     "fullName": "Lucas Freitas",
@@ -6510,7 +6510,7 @@
     "apps": 6,
     "goals": 1,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-315293": {
     "fullName": "Adson",
@@ -6523,7 +6523,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-285203": {
     "fullName": "Marino Hinestroza",
@@ -6536,13 +6536,13 @@
     "apps": 22,
     "goals": 2,
     "debut": "2026-02-05",
-    "active": true
+    "active": false
   },
   "p-espn-307717": {
     "fullName": "Maurício Garcez",
     "shirtName": "M. Garcez",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 31,
     "birthdate": "1997-03-16",
     "nationality": "BRA",
@@ -6588,7 +6588,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-11-18",
-    "active": true
+    "active": false
   },
   "p-espn-403572": {
     "fullName": "Kauã Moraes Silva",
@@ -6601,7 +6601,7 @@
     "apps": 13,
     "goals": 2,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-417822": {
     "fullName": "Enzo Vágner",
@@ -6627,7 +6627,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-303474": {
     "fullName": "Gustavo",
@@ -6640,7 +6640,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-05-02",
-    "active": true
+    "active": false
   },
   "p-espn-203693": {
     "fullName": "Keno",
@@ -6653,7 +6653,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-02-06",
-    "active": true
+    "active": false
   },
   "p-espn-399286": {
     "fullName": "Brayan",
@@ -6679,7 +6679,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-02-11",
-    "active": true
+    "active": false
   },
   "p-espn-402426": {
     "fullName": "Edenilson",
@@ -6692,7 +6692,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-03-14",
-    "active": true
+    "active": false
   },
   "p-espn-253009": {
     "fullName": "Lucas",
@@ -6705,7 +6705,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-02-11",
-    "active": true
+    "active": false
   },
   "p-espn-287941": {
     "fullName": "Lucas Arcanjo",
@@ -6718,7 +6718,7 @@
     "apps": 34,
     "goals": 0,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-170369": {
     "fullName": "Danilo",
@@ -6731,13 +6731,13 @@
     "apps": 13,
     "goals": 1,
     "debut": "2026-03-22",
-    "active": true
+    "active": false
   },
   "p-espn-236283": {
     "fullName": "Bruno Pacheco",
     "shirtName": "B. Pacheco",
     "team": "cha",
-    "position": "M",
+    "position": "D",
     "jersey": 91,
     "birthdate": "1991-12-08",
     "nationality": "BRA",
@@ -6783,7 +6783,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-235116": {
     "fullName": "Luis Sinisterra",
@@ -6796,7 +6796,7 @@
     "apps": 8,
     "goals": 1,
     "debut": "2026-02-11",
-    "active": true
+    "active": false
   },
   "p-espn-383087": {
     "fullName": "Marcelo",
@@ -6809,7 +6809,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-215934": {
     "fullName": "Mateo Casierra",
@@ -6822,7 +6822,7 @@
     "apps": 23,
     "goals": 3,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-236097": {
     "fullName": "Savio",
@@ -6848,7 +6848,7 @@
     "apps": 18,
     "goals": 1,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-234842": {
     "fullName": "Paulo Henrique",
@@ -6861,7 +6861,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-379502": {
     "fullName": "Luiz Gustavo",
@@ -6874,7 +6874,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-206953": {
     "fullName": "Lucas Ramon",
@@ -6887,7 +6887,7 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-146109": {
     "fullName": "Wálter Kannemann",
@@ -6900,7 +6900,7 @@
     "apps": 12,
     "goals": 1,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-399421": {
     "fullName": "Gabriel Mec",
@@ -6926,7 +6926,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-113352": {
     "fullName": "Luiz Gustavo",
@@ -6939,7 +6939,7 @@
     "apps": 31,
     "goals": 4,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-417344": {
     "fullName": "Bruninho",
@@ -6965,7 +6965,7 @@
     "apps": 21,
     "goals": 2,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-399297": {
     "fullName": "Gustavo Henrique",
@@ -6978,7 +6978,7 @@
     "apps": 25,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-408862": {
     "fullName": "João Ananias",
@@ -6991,7 +6991,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-04-25",
-    "active": true
+    "active": false
   },
   "p-espn-304365": {
     "fullName": "Moisés",
@@ -7004,7 +7004,7 @@
     "apps": 13,
     "goals": 2,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-336622": {
     "fullName": "Hércules",
@@ -7017,7 +7017,7 @@
     "apps": 33,
     "goals": 6,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-194039": {
     "fullName": "Yeferson Soteldo",
@@ -7030,7 +7030,7 @@
     "apps": 24,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-365558": {
     "fullName": "Ythallo",
@@ -7082,7 +7082,7 @@
     "apps": 29,
     "goals": 1,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-361471": {
     "fullName": "João Pedro",
@@ -7095,7 +7095,7 @@
     "apps": 8,
     "goals": 1,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-223437": {
     "fullName": "Allan",
@@ -7108,7 +7108,7 @@
     "apps": 23,
     "goals": 0,
     "debut": "2026-02-12",
-    "active": true
+    "active": false
   },
   "p-espn-381273": {
     "fullName": "Yuri Leles",
@@ -7160,7 +7160,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-371496": {
     "fullName": "Luiz Gustavo",
@@ -7173,7 +7173,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-386191": {
     "fullName": "Gustavo Reis",
@@ -7186,7 +7186,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-319652": {
     "fullName": "Thalisson Gabriel",
@@ -7257,7 +7257,7 @@
     "fullName": "Matheus Bahia",
     "shirtName": "M. Bahia",
     "team": "int",
-    "position": "M",
+    "position": "D",
     "jersey": 6,
     "birthdate": "1999-08-11",
     "nationality": "BRA",
@@ -7277,7 +7277,7 @@
     "apps": 22,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-402686": {
     "fullName": "Djhordney Ferreira",
@@ -7290,7 +7290,7 @@
     "apps": 14,
     "goals": 0,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-260392": {
     "fullName": "Cauly",
@@ -7303,7 +7303,7 @@
     "apps": 16,
     "goals": 1,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-361627": {
     "fullName": "Felipe Negrucci",
@@ -7329,7 +7329,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-195756": {
     "fullName": "Fabrizio Angileri",
@@ -7342,7 +7342,7 @@
     "apps": 17,
     "goals": 1,
     "debut": "2026-02-25",
-    "active": true
+    "active": false
   },
   "p-espn-361442": {
     "fullName": "Kauê Camargo",
@@ -7355,7 +7355,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-04-02",
-    "active": true
+    "active": false
   },
   "p-espn-239566": {
     "fullName": "Jhon Arias",
@@ -7368,7 +7368,7 @@
     "apps": 30,
     "goals": 7,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-152812": {
     "fullName": "Felipe Anderson",
@@ -7381,7 +7381,7 @@
     "apps": 27,
     "goals": 3,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-403162": {
     "fullName": "Keven Samuel",
@@ -7394,7 +7394,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-290594": {
     "fullName": "Juan Nardoni",
@@ -7407,7 +7407,7 @@
     "apps": 18,
     "goals": 1,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-417484": {
     "fullName": "Jeferson Forneck",
@@ -7420,7 +7420,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-380443": {
     "fullName": "Riquelme Freitas",
@@ -7433,7 +7433,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-04-26",
-    "active": true
+    "active": false
   },
   "p-espn-361299": {
     "fullName": "Tomás Pérez",
@@ -7446,7 +7446,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-173621": {
     "fullName": "Willian Arão",
@@ -7459,7 +7459,7 @@
     "apps": 28,
     "goals": 2,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-132948": {
     "fullName": "Neymar",
@@ -7472,7 +7472,7 @@
     "apps": 19,
     "goals": 10,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-334756": {
     "fullName": "Cuiabano",
@@ -7485,7 +7485,7 @@
     "apps": 28,
     "goals": 1,
     "debut": "2026-02-26",
-    "active": true
+    "active": false
   },
   "p-espn-156502": {
     "fullName": "Daniel Borges",
@@ -7498,7 +7498,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-94310": {
     "fullName": "Edson Carioca",
@@ -7511,7 +7511,7 @@
     "apps": 26,
     "goals": 4,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-155466": {
     "fullName": "Gabriel",
@@ -7537,7 +7537,7 @@
     "apps": 20,
     "goals": 3,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-270486": {
     "fullName": "Christian Oliva",
@@ -7550,7 +7550,7 @@
     "apps": 29,
     "goals": 2,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-220747": {
     "fullName": "Lyanco",
@@ -7563,7 +7563,7 @@
     "apps": 13,
     "goals": 1,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-361460": {
     "fullName": "Patrick Silva",
@@ -7576,7 +7576,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-10-07",
-    "active": true
+    "active": false
   },
   "p-espn-400314": {
     "fullName": "David Martins",
@@ -7589,7 +7589,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-400328": {
     "fullName": "Wendel Passos",
@@ -7602,7 +7602,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-10-25",
-    "active": true
+    "active": false
   },
   "p-espn-334243": {
     "fullName": "Marcos Victor",
@@ -7615,7 +7615,7 @@
     "apps": 14,
     "goals": 1,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-293047": {
     "fullName": "Edu",
@@ -7628,7 +7628,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-03-11",
-    "active": true
+    "active": false
   },
   "p-espn-420159": {
     "fullName": "Anderson Bispo Dos Santos",
@@ -7641,7 +7641,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-03-14",
-    "active": true
+    "active": false
   },
   "p-espn-199789": {
     "fullName": "Renzo López",
@@ -7667,7 +7667,7 @@
     "apps": 11,
     "goals": 1,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-234080": {
     "fullName": "Keiller",
@@ -7680,7 +7680,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-234765": {
     "fullName": "Luiz Araújo",
@@ -7693,7 +7693,7 @@
     "apps": 19,
     "goals": 2,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-383097": {
     "fullName": "Murilo Rhikman",
@@ -7745,7 +7745,7 @@
     "apps": 24,
     "goals": 6,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-235941": {
     "fullName": "Julian Millan",
@@ -7758,7 +7758,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-05-03",
-    "active": true
+    "active": false
   },
   "p-espn-269546": {
     "fullName": "Marcelo Pitaluga",
@@ -7771,7 +7771,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-199012": {
     "fullName": "Alisson",
@@ -7784,7 +7784,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-382967": {
     "fullName": "Aranha",
@@ -7810,7 +7810,7 @@
     "apps": 16,
     "goals": 0,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-402685": {
     "fullName": "Nicolas",
@@ -7823,7 +7823,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-03-12",
-    "active": true
+    "active": false
   },
   "p-espn-301592": {
     "fullName": "Ênio",
@@ -7875,7 +7875,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-359439": {
     "fullName": "Leonel Pérez",
@@ -7901,7 +7901,7 @@
     "apps": 15,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-233826": {
     "fullName": "Raul",
@@ -7959,7 +7959,7 @@
     "fullName": "Júnior Santos",
     "shirtName": "J. Santos",
     "team": "bot",
-    "position": "M",
+    "position": "A",
     "jersey": 7,
     "birthdate": "1994-10-11",
     "nationality": "BRA",
@@ -7979,7 +7979,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-12-03",
-    "active": true
+    "active": false
   },
   "p-espn-231324": {
     "fullName": "Lucas Verissimo",
@@ -7992,7 +7992,7 @@
     "apps": 19,
     "goals": 0,
     "debut": "2026-03-22",
-    "active": true
+    "active": false
   },
   "p-espn-347456": {
     "fullName": "Kaio",
@@ -8005,7 +8005,7 @@
     "apps": 25,
     "goals": 9,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-373775": {
     "fullName": "Julio Fidelis",
@@ -8018,7 +8018,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-08-22",
-    "active": true
+    "active": false
   },
   "p-espn-315283": {
     "fullName": "Renan",
@@ -8031,7 +8031,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-03-15",
-    "active": true
+    "active": false
   },
   "p-espn-417438": {
     "fullName": "William Fernando",
@@ -8057,7 +8057,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-307476": {
     "fullName": "Vinicius",
@@ -8083,7 +8083,7 @@
     "apps": 17,
     "goals": 0,
     "debut": "2026-04-03",
-    "active": true
+    "active": false
   },
   "p-espn-417345": {
     "fullName": "Claudinho",
@@ -8096,7 +8096,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-05-17",
-    "active": true
+    "active": false
   },
   "p-espn-371530": {
     "fullName": "Rhuan Gabriel",
@@ -8109,7 +8109,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-03-18",
-    "active": true
+    "active": false
   },
   "p-espn-187100": {
     "fullName": "Martin Braithwaite",
@@ -8122,7 +8122,7 @@
     "apps": 28,
     "goals": 2,
     "debut": "2026-03-22",
-    "active": true
+    "active": false
   },
   "p-espn-379661": {
     "fullName": "Diego Tarzia",
@@ -8135,7 +8135,7 @@
     "apps": 31,
     "goals": 3,
     "debut": "2026-03-19",
-    "active": true
+    "active": false
   },
   "p-espn-383950": {
     "fullName": "Zé Vitor",
@@ -8148,7 +8148,7 @@
     "apps": 26,
     "goals": 1,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-402660": {
     "fullName": "Gean",
@@ -8161,13 +8161,13 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-10-31",
-    "active": true
+    "active": false
   },
   "p-espn-235385": {
     "fullName": "Gabriel Taliari",
     "shirtName": "G. Taliari",
     "team": "rem",
-    "position": "M",
+    "position": "A",
     "jersey": 19,
     "birthdate": "1997-04-13",
     "nationality": "BRA",
@@ -8213,7 +8213,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-404206": {
     "fullName": "Rafael Gonzaga",
@@ -8226,7 +8226,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-04-19",
-    "active": true
+    "active": false
   },
   "p-espn-367088": {
     "fullName": "Caio Roque",
@@ -8278,7 +8278,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-334787": {
     "fullName": "João Moreira",
@@ -8304,7 +8304,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398719": {
     "fullName": "Victor Hugo",
@@ -8330,7 +8330,7 @@
     "apps": 30,
     "goals": 13,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-357482": {
     "fullName": "Isaac",
@@ -8356,7 +8356,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398722": {
     "fullName": "Riquelme Avellar",
@@ -8369,7 +8369,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-417752": {
     "fullName": "Jotavve Fonseca",
@@ -8382,7 +8382,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-04-01",
-    "active": true
+    "active": false
   },
   "p-espn-165749": {
     "fullName": "Germán Cano",
@@ -8395,7 +8395,7 @@
     "apps": 11,
     "goals": 1,
     "debut": "2026-04-02",
-    "active": true
+    "active": false
   },
   "p-espn-169136": {
     "fullName": "Jesse Lingard",
@@ -8408,7 +8408,7 @@
     "apps": 21,
     "goals": 0,
     "debut": "2026-04-02",
-    "active": true
+    "active": false
   },
   "p-espn-276217": {
     "fullName": "Anderson Paixão",
@@ -8447,7 +8447,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-04-11",
-    "active": true
+    "active": false
   },
   "p-espn-277092": {
     "fullName": "Mayk",
@@ -8512,7 +8512,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-11-18",
-    "active": true
+    "active": false
   },
   "p-espn-400264": {
     "fullName": "Bernardo Zortea",
@@ -8525,7 +8525,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-04-03",
-    "active": true
+    "active": false
   },
   "p-espn-421314": {
     "fullName": "David Alves",
@@ -8538,7 +8538,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-17",
-    "active": true
+    "active": false
   },
   "p-espn-302240": {
     "fullName": "Wemerson Do Carmo Silva",
@@ -8564,7 +8564,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421414": {
     "fullName": "Iago Machado",
@@ -8577,7 +8577,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-09-13",
-    "active": true
+    "active": false
   },
   "p-espn-361457": {
     "fullName": "Luiz Benedetti",
@@ -8590,7 +8590,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-04-19",
-    "active": true
+    "active": false
   },
   "p-espn-421416": {
     "fullName": "Jhuan Nunes",
@@ -8603,7 +8603,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-04-12",
-    "active": true
+    "active": false
   },
   "p-espn-400263": {
     "fullName": "Luis Eduardo",
@@ -8616,7 +8616,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-05-17",
-    "active": true
+    "active": false
   },
   "p-espn-402428": {
     "fullName": "Kauan Santos",
@@ -8629,7 +8629,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-383055": {
     "fullName": "Luis Osorio",
@@ -8642,7 +8642,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-05-23",
-    "active": true
+    "active": false
   },
   "p-espn-362496": {
     "fullName": "Jhoan Hernández",
@@ -8681,7 +8681,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-399414": {
     "fullName": "Jacaré",
@@ -8694,7 +8694,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379484": {
     "fullName": "Igor Felisberto",
@@ -8707,7 +8707,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-12-03",
-    "active": true
+    "active": false
   },
   "p-espn-413248": {
     "fullName": "Benjamin Arhin",
@@ -8733,7 +8733,7 @@
     "apps": 10,
     "goals": 1,
     "debut": "2026-04-19",
-    "active": true
+    "active": false
   },
   "p-espn-172269": {
     "fullName": "Saúl Ñíguez",
@@ -8746,7 +8746,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-04-19",
-    "active": true
+    "active": false
   },
   "p-espn-422022": {
     "fullName": "Iuri Jean Carlo Neres Dos Santos",
@@ -8759,7 +8759,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-384395": {
     "fullName": "João Pedro",
@@ -8772,7 +8772,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-196879": {
     "fullName": "Alex Santana",
@@ -8785,7 +8785,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-05-03",
-    "active": true
+    "active": false
   },
   "p-espn-382969": {
     "fullName": "Wendell Sacramento",
@@ -8798,7 +8798,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-258271": {
     "fullName": "Paulinho",
@@ -8811,7 +8811,7 @@
     "apps": 7,
     "goals": 2,
     "debut": "2026-05-02",
-    "active": true
+    "active": false
   },
   "p-espn-421478": {
     "fullName": "Samuel Mendes",
@@ -8824,7 +8824,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-05-23",
-    "active": true
+    "active": false
   },
   "p-espn-383036": {
     "fullName": "Mateus Iseppe",
@@ -8850,7 +8850,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-05-31",
-    "active": true
+    "active": false
   },
   "p-espn-421626": {
     "fullName": "Breno de Moraes",
@@ -8863,7 +8863,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-05-03",
-    "active": true
+    "active": false
   },
   "p-espn-203754": {
     "fullName": "Thomazella",
@@ -8876,7 +8876,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-07-29",
-    "active": true
+    "active": false
   },
   "p-espn-400429": {
     "fullName": "Nícollas",
@@ -8889,7 +8889,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-403736": {
     "fullName": "Lucas Taverna",
@@ -8902,7 +8902,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-05-17",
-    "active": true
+    "active": false
   },
   "p-espn-422157": {
     "fullName": "Luiz Felipe De Morais Francisco",
@@ -8928,7 +8928,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-401309": {
     "fullName": "Johnny Góes",
@@ -8941,7 +8941,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-402641": {
     "fullName": "Ramon Rique",
@@ -8954,7 +8954,7 @@
     "apps": 12,
     "goals": 1,
     "debut": "2026-05-10",
-    "active": true
+    "active": false
   },
   "p-espn-379269": {
     "fullName": "Pablo",
@@ -8967,7 +8967,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-399074": {
     "fullName": "Hugo",
@@ -8993,7 +8993,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-17",
-    "active": true
+    "active": false
   },
   "p-espn-292396": {
     "fullName": "Claudinho",
@@ -9032,7 +9032,7 @@
     "apps": 13,
     "goals": 1,
     "debut": "2026-08-08",
-    "active": true
+    "active": false
   },
   "p-espn-238449": {
     "fullName": "Mathías Villasanti",
@@ -9045,7 +9045,7 @@
     "apps": 18,
     "goals": 1,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-403721": {
     "fullName": "João Alencar",
@@ -9058,7 +9058,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-10-18",
-    "active": true
+    "active": false
   },
   "p-espn-422922": {
     "fullName": "Davizinho",
@@ -9071,7 +9071,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-05-23",
-    "active": true
+    "active": false
   },
   "p-espn-422534": {
     "fullName": "Arthur Monteiro",
@@ -9084,7 +9084,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-405455": {
     "fullName": "Victor Vinicius Teodoro Ferraz",
@@ -9097,7 +9097,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379379": {
     "fullName": "Lukas Zuccarello",
@@ -9110,7 +9110,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-31",
-    "active": true
+    "active": false
   },
   "p-espn-379267": {
     "fullName": "Bruno Lopes",
@@ -9123,7 +9123,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-31",
-    "active": true
+    "active": false
   },
   "p-espn-405498": {
     "fullName": "Weimar Vivas",
@@ -9136,7 +9136,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-381283": {
     "fullName": "Filipe",
@@ -9162,7 +9162,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-376479": {
     "fullName": "João Victor",
@@ -9175,7 +9175,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-417653": {
     "fullName": "Alan Santos",
@@ -9188,7 +9188,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402494": {
     "fullName": "Joshua",
@@ -9201,7 +9201,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-417897": {
     "fullName": "Daniel Carvalho Marinho Da Silva",
@@ -9214,7 +9214,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417483": {
     "fullName": "Gabriel Menegon",
@@ -9227,7 +9227,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-05-30",
-    "active": true
+    "active": false
   },
   "p-espn-417810": {
     "fullName": "Victor",
@@ -9240,7 +9240,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-380536": {
     "fullName": "Anthony",
@@ -9266,7 +9266,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-302124": {
     "fullName": "Fintelman",
@@ -9279,7 +9279,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400891": {
     "fullName": "Yuri",
@@ -9292,7 +9292,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-405272": {
     "fullName": "Victor Gabriel",
@@ -9305,7 +9305,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-382963": {
     "fullName": "Rafael Coutinho",
@@ -9318,7 +9318,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-421488": {
     "fullName": "Eduardo",
@@ -9331,7 +9331,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421487": {
     "fullName": "Kone Zie Mohamed",
@@ -9344,7 +9344,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-412904": {
     "fullName": "Kauan Lima",
@@ -9357,7 +9357,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-269645": {
     "fullName": "Matheus",
@@ -9383,7 +9383,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398660": {
     "fullName": "Davi Schuindt",
@@ -9412,8 +9412,8 @@
     "active": true
   },
   "p-espn-3102504": {
-    "fullName": "Lucas Emanuel Jales Do Nascimento",
-    "shirtName": "L. Jales Do Nascimento",
+    "fullName": "Lucas Emanuel",
+    "shirtName": "Lucas Emanuel",
     "team": "bot",
     "position": "A",
     "jersey": 79,
@@ -9474,7 +9474,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-07-16",
-    "active": true
+    "active": false
   },
   "p-espn-215771": {
     "fullName": "Tomás Pochettino",
@@ -9487,7 +9487,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-07-16",
-    "active": true
+    "active": false
   },
   "p-espn-200206": {
     "fullName": "Emanuel Britez",
@@ -9500,7 +9500,7 @@
     "apps": 16,
     "goals": 1,
     "debut": "2026-07-16",
-    "active": true
+    "active": false
   },
   "p-espn-196873": {
     "fullName": "Jair",
@@ -9513,7 +9513,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-07-25",
-    "active": true
+    "active": false
   },
   "p-espn-157066": {
     "fullName": "Bruno Matias",
@@ -9565,7 +9565,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-314915": {
     "fullName": "Bruno Santos",
@@ -9578,7 +9578,7 @@
     "apps": 19,
     "goals": 3,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-218913": {
     "fullName": "Fernando",
@@ -9591,7 +9591,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-07-17",
-    "active": true
+    "active": false
   },
   "p-espn-199011": {
     "fullName": "Georgemy",
@@ -9604,7 +9604,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-256905": {
     "fullName": "Elias",
@@ -9617,7 +9617,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-3103553": {
     "fullName": "Gutte",
@@ -9630,7 +9630,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-05",
-    "active": true
+    "active": false
   },
   "p-espn-387949": {
     "fullName": "Ruan Pablo",
@@ -9643,7 +9643,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-07-21",
-    "active": true
+    "active": false
   },
   "p-espn-173174": {
     "fullName": "Guido Herrera",
@@ -9656,7 +9656,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417356": {
     "fullName": "Paulo Roberto",
@@ -9669,7 +9669,7 @@
     "apps": 16,
     "goals": 2,
     "debut": "2026-07-22",
-    "active": true
+    "active": false
   },
   "p-espn-402818": {
     "fullName": "Tissi",
@@ -9682,7 +9682,7 @@
     "apps": 12,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-276058": {
     "fullName": "Brian Ocampo",
@@ -9695,7 +9695,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-07-22",
-    "active": true
+    "active": false
   },
   "p-espn-3105977": {
     "fullName": "Miguel Bilong",
@@ -9708,7 +9708,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-412292": {
     "fullName": "Heittor",
@@ -9721,7 +9721,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-07-22",
-    "active": true
+    "active": false
   },
   "p-espn-332352": {
     "fullName": "Kaique",
@@ -9838,7 +9838,7 @@
     "apps": 14,
     "goals": 1,
     "debut": "2026-07-23",
-    "active": true
+    "active": false
   },
   "p-espn-295005": {
     "fullName": "Gabriel Pec",
@@ -9851,7 +9851,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-07-23",
-    "active": true
+    "active": false
   },
   "p-espn-404611": {
     "fullName": "Vitor Lamounier",
@@ -9864,7 +9864,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-259879": {
     "fullName": "Joao Victor",
@@ -9877,7 +9877,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-07-23",
-    "active": true
+    "active": false
   },
   "p-espn-371525": {
     "fullName": "Isac",
@@ -9890,7 +9890,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-378910": {
     "fullName": "Jorge Rivaldo",
@@ -9903,7 +9903,7 @@
     "apps": 13,
     "goals": 2,
     "debut": "2026-07-30",
-    "active": true
+    "active": false
   },
   "p-espn-271706": {
     "fullName": "Matheus Piauí",
@@ -9937,8 +9937,8 @@
     "team": "bot",
     "position": "D",
     "jersey": 33,
-    "birthdate": "2001-09-29",
-    "nationality": "URU",
+    "birthdate": "2003-01-09",
+    "nationality": "ARG",
     "apps": 6,
     "goals": 0,
     "debut": "2026-08-16",
@@ -9961,7 +9961,7 @@
     "fullName": "Paulo Victor",
     "shirtName": "Paulo Victor",
     "team": "bot",
-    "position": "M",
+    "position": "D",
     "jersey": 29,
     "birthdate": "1995-01-03",
     "nationality": "BRA",
@@ -9981,7 +9981,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-301225": {
     "fullName": "Fernando",
@@ -10000,7 +10000,7 @@
     "fullName": "Bruno",
     "shirtName": "Bruno",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 20,
     "birthdate": "1995-03-05",
     "nationality": "BRA",
@@ -10033,7 +10033,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-250904": {
     "fullName": "Gustavo Mosquito",
@@ -10046,7 +10046,7 @@
     "apps": 8,
     "goals": 1,
     "debut": "2026-07-25",
-    "active": true
+    "active": false
   },
   "p-espn-318291": {
     "fullName": "Alejo Veliz",
@@ -10059,7 +10059,7 @@
     "apps": 19,
     "goals": 4,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-402423": {
     "fullName": "Zé Lucas",
@@ -10072,7 +10072,7 @@
     "apps": 17,
     "goals": 2,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-404202": {
     "fullName": "Felipe Morais",
@@ -10085,7 +10085,7 @@
     "apps": 8,
     "goals": 1,
     "debut": "2026-07-31",
-    "active": true
+    "active": false
   },
   "p-espn-236410": {
     "fullName": "Rodrigo Rodrigues",
@@ -10098,7 +10098,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-07-31",
-    "active": true
+    "active": false
   },
   "p-espn-304659": {
     "fullName": "Matheus Nascimento",
@@ -10111,7 +10111,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-250059": {
     "fullName": "Jovane Cabral",
@@ -10124,7 +10124,7 @@
     "apps": 7,
     "goals": 1,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-358811": {
     "fullName": "Diego Caito",
@@ -10137,7 +10137,7 @@
     "apps": 13,
     "goals": 1,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-96254": {
     "fullName": "Thiago Silva",
@@ -10150,7 +10150,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-07-26",
-    "active": true
+    "active": false
   },
   "p-espn-238897": {
     "fullName": "Buta",
@@ -10163,7 +10163,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-08-29",
-    "active": true
+    "active": false
   },
   "p-espn-290028": {
     "fullName": "Edson Fernando",
@@ -10189,7 +10189,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-07-29",
-    "active": true
+    "active": false
   },
   "p-espn-304469": {
     "fullName": "Calebe",
@@ -10215,7 +10215,7 @@
     "apps": 15,
     "goals": 2,
     "debut": "2026-08-08",
-    "active": true
+    "active": false
   },
   "p-espn-219234": {
     "fullName": "Domingos Duarte",
@@ -10228,7 +10228,7 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-302628": {
     "fullName": "Thiago Borbas",
@@ -10241,7 +10241,7 @@
     "apps": 8,
     "goals": 2,
     "debut": "2026-08-08",
-    "active": true
+    "active": false
   },
   "p-espn-3108270": {
     "fullName": "Túlio Eduardo Silva De Oliveira",
@@ -10319,7 +10319,7 @@
     "apps": 11,
     "goals": 3,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-373806": {
     "fullName": "João Costa",
@@ -10332,7 +10332,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-118688": {
     "fullName": "Luciano Rodríguez",
@@ -10345,7 +10345,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-417353": {
     "fullName": "João Kempes",
@@ -10371,7 +10371,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-10-11",
-    "active": true
+    "active": false
   },
   "p-espn-389360": {
     "fullName": "Marquinhos",
@@ -10384,7 +10384,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-340596": {
     "fullName": "Kerwin Vargas",
@@ -10397,7 +10397,7 @@
     "apps": 13,
     "goals": 5,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-360826": {
     "fullName": "Dantas",
@@ -10410,7 +10410,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-08-09",
-    "active": true
+    "active": false
   },
   "p-espn-383042": {
     "fullName": "Ryan Francisco",
@@ -10423,7 +10423,7 @@
     "apps": 5,
     "goals": 1,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-285446": {
     "fullName": "Heitor",
@@ -10462,7 +10462,7 @@
     "apps": 15,
     "goals": 4,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-271473": {
     "fullName": "Santiago Sosa",
@@ -10475,7 +10475,7 @@
     "apps": 15,
     "goals": 1,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-307756": {
     "fullName": "Kevin Castaño",
@@ -10488,7 +10488,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-226787": {
     "fullName": "Filip Krovinovic",
@@ -10501,7 +10501,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-08-16",
-    "active": true
+    "active": false
   },
   "p-espn-215815": {
     "fullName": "Marlon Lopes",
@@ -10540,7 +10540,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-161559": {
     "fullName": "Fred",
@@ -10553,7 +10553,7 @@
     "apps": 9,
     "goals": 0,
     "debut": "2026-08-22",
-    "active": true
+    "active": false
   },
   "p-espn-361949": {
     "fullName": "Leó Aragão",
@@ -10566,7 +10566,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3098485": {
     "fullName": "Alex Bruno Da Costa Lima",
@@ -10579,7 +10579,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-08-29",
-    "active": true
+    "active": false
   },
   "p-espn-194929": {
     "fullName": "Danilo Barbosa",
@@ -10592,7 +10592,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-08-23",
-    "active": true
+    "active": false
   },
   "p-espn-409768": {
     "fullName": "Bruno André Azevedo Ribeiro",
@@ -10605,13 +10605,13 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-287368": {
     "fullName": "Dylan Borrero",
     "shirtName": "D. Borrero",
     "team": "cha",
-    "position": "M",
+    "position": "A",
     "jersey": 77,
     "birthdate": "2002-01-05",
     "nationality": "COL",
@@ -10657,7 +10657,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-382961": {
     "fullName": "Luiz Fernando",
@@ -10670,7 +10670,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421503": {
     "fullName": "André Lucas",
@@ -10683,7 +10683,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-3096758": {
     "fullName": "Luciano Bertolo Ludwig",
@@ -10722,7 +10722,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417545": {
     "fullName": "Khensane",
@@ -10735,7 +10735,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-292259": {
     "fullName": "Bruno Duarte",
@@ -10748,7 +10748,7 @@
     "apps": 13,
     "goals": 5,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-3139449": {
     "fullName": "Gabriel Ibson Evangelista Da Silva",
@@ -10761,7 +10761,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-414769": {
     "fullName": "Joaquin Freitas",
@@ -10774,7 +10774,7 @@
     "apps": 11,
     "goals": 0,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-303328": {
     "fullName": "Anthony Valencia",
@@ -10787,7 +10787,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-09-06",
-    "active": true
+    "active": false
   },
   "p-espn-225541": {
     "fullName": "Bruno Bertinato",
@@ -10800,7 +10800,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421952": {
     "fullName": "Wanderson",
@@ -10813,7 +10813,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-198346": {
     "fullName": "Richard",
@@ -10826,7 +10826,7 @@
     "apps": 4,
     "goals": 0,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-358798": {
     "fullName": "Rodrigo",
@@ -10839,7 +10839,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-421390": {
     "fullName": "Ruan Sales",
@@ -10852,7 +10852,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-336485": {
     "fullName": "Alan Lescano",
@@ -10865,7 +10865,7 @@
     "apps": 13,
     "goals": 5,
     "debut": "2026-09-12",
-    "active": true
+    "active": false
   },
   "p-espn-319530": {
     "fullName": "Arthur Chaves",
@@ -10891,7 +10891,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-10-07",
-    "active": true
+    "active": false
   },
   "p-espn-182187": {
     "fullName": "Rodinei",
@@ -10904,7 +10904,7 @@
     "apps": 13,
     "goals": 0,
     "debut": "2026-09-13",
-    "active": true
+    "active": false
   },
   "p-espn-3097346": {
     "fullName": "Darlan Silva Dutra",
@@ -10917,7 +10917,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-321370": {
     "fullName": "Rúben Ismael",
@@ -10930,7 +10930,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-11-06",
-    "active": true
+    "active": false
   },
   "p-espn-415446": {
     "fullName": "Yago Veloso",
@@ -10943,7 +10943,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-234015": {
     "fullName": "Léo Duarte",
@@ -10956,7 +10956,7 @@
     "apps": 7,
     "goals": 0,
     "debut": "2026-10-03",
-    "active": true
+    "active": false
   },
   "p-espn-249088": {
     "fullName": "Dudu",
@@ -10995,13 +10995,13 @@
     "apps": 5,
     "goals": 0,
     "debut": "2026-09-19",
-    "active": true
+    "active": false
   },
   "p-espn-176733": {
     "fullName": "Hakim Ziyech",
     "shirtName": "H. Ziyech",
     "team": "bot",
-    "position": "A",
+    "position": "M",
     "jersey": 22,
     "birthdate": "1993-03-19",
     "nationality": "MOR",
@@ -11021,7 +11021,7 @@
     "apps": 6,
     "goals": 1,
     "debut": "2026-10-18",
-    "active": true
+    "active": false
   },
   "p-espn-276240": {
     "fullName": "Nicolás Fonseca",
@@ -11034,7 +11034,7 @@
     "apps": 10,
     "goals": 0,
     "debut": "2026-09-19",
-    "active": true
+    "active": false
   },
   "p-espn-242711": {
     "fullName": "Fabricio Bustos",
@@ -11047,7 +11047,7 @@
     "apps": 6,
     "goals": 0,
     "debut": "2026-09-19",
-    "active": true
+    "active": false
   },
   "p-espn-376489": {
     "fullName": "Pedro Lima",
@@ -11060,7 +11060,7 @@
     "apps": 12,
     "goals": 2,
     "debut": "2026-09-20",
-    "active": true
+    "active": false
   },
   "p-espn-254032": {
     "fullName": "Matías Viña",
@@ -11073,7 +11073,7 @@
     "apps": 8,
     "goals": 0,
     "debut": "2026-10-08",
-    "active": true
+    "active": false
   },
   "p-espn-379721": {
     "fullName": "Samuel Barros",
@@ -11086,7 +11086,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421939": {
     "fullName": "Andres Gonzalez",
@@ -11112,7 +11112,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421526": {
     "fullName": "Emanuel Mariano",
@@ -11125,7 +11125,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-285233": {
     "fullName": "Ignacio Laquintana",
@@ -11138,7 +11138,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-10-07",
-    "active": true
+    "active": false
   },
   "p-espn-338662": {
     "fullName": "Gabriel Werner",
@@ -11164,7 +11164,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-383059": {
     "fullName": "João Pedro",
@@ -11177,7 +11177,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-399079": {
     "fullName": "Bezerra",
@@ -11190,7 +11190,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-23",
-    "active": true
+    "active": false
   },
   "p-espn-3144811": {
     "fullName": "Guilherme Pires Soares",
@@ -11203,7 +11203,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-361658": {
     "fullName": "Fabiano",
@@ -11216,7 +11216,7 @@
     "apps": 2,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-290585": {
     "fullName": "Lautaro López",
@@ -11229,7 +11229,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400904": {
     "fullName": "Bruno Baldini",
@@ -11242,7 +11242,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-10-24",
-    "active": true
+    "active": false
   },
   "p-espn-422539": {
     "fullName": "Leonardo Cerci",
@@ -11255,7 +11255,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-318606": {
     "fullName": "Loide",
@@ -11268,7 +11268,7 @@
     "apps": 3,
     "goals": 0,
     "debut": "2026-11-14",
-    "active": true
+    "active": false
   },
   "p-espn-417347": {
     "fullName": "Kauan Stabelini",
@@ -11281,7 +11281,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-10-24",
-    "active": true
+    "active": false
   },
   "p-espn-382893": {
     "fullName": "Henrique Menke",
@@ -11307,7 +11307,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-410939": {
     "fullName": "Gabriel Veneno",
@@ -11320,7 +11320,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-05",
-    "active": true
+    "active": false
   },
   "p-espn-398929": {
     "fullName": "Eric",
@@ -11333,7 +11333,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-401051": {
     "fullName": "Wanderson Junior",
@@ -11346,7 +11346,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-5330627": {
     "fullName": "Vinicius Almeida",
@@ -11359,7 +11359,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400910": {
     "fullName": "Gleidson",
@@ -11385,7 +11385,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-12-03",
-    "active": true
+    "active": false
   },
   "p-espn-404207": {
     "fullName": "Vitor Hugo",
@@ -11398,7 +11398,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-410897": {
     "fullName": "Gustavo Alves",
@@ -11411,7 +11411,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-27",
-    "active": true
+    "active": false
   },
   "p-espn-236098": {
     "fullName": "Kaio",
@@ -11437,7 +11437,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-5334106": {
     "fullName": "Vitor Gabriel Boteon Martinelli",
@@ -11450,7 +11450,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402697": {
     "fullName": "Robson",
@@ -11463,7 +11463,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-5334383": {
     "fullName": "Geovanne De Souza Soares",
@@ -11476,7 +11476,7 @@
     "apps": 1,
     "goals": 0,
     "debut": "2026-11-24",
-    "active": true
+    "active": false
   },
   "p-espn-404711": {
     "fullName": "Alejandro Ararat",
@@ -11489,7 +11489,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-5335314": {
     "fullName": "Lucas Miranda De Souza",
@@ -11502,7 +11502,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-371432": {
     "fullName": "Phillipe Gabriel",
@@ -11515,7 +11515,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-384025": {
     "fullName": "Matheus Dias",
@@ -11528,7 +11528,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398661": {
     "fullName": "Gustavo Felix",
@@ -11541,7 +11541,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402694": {
     "fullName": "Luiz Felipe",
@@ -11567,7 +11567,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-332351": {
     "fullName": "Kaiky Naves",
@@ -11593,7 +11593,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-413749": {
     "fullName": "Derick",
@@ -11606,7 +11606,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-413761": {
     "fullName": "Luccas Ramon",
@@ -11619,7 +11619,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421486": {
     "fullName": "Luis Saboia",
@@ -11632,7 +11632,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-408185": {
     "fullName": "Guilherme Nogueira",
@@ -11645,7 +11645,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421504": {
     "fullName": "Ruan Yago",
@@ -11658,7 +11658,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421506": {
     "fullName": "Isaac",
@@ -11671,7 +11671,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421507": {
     "fullName": "João Paulo",
@@ -11684,7 +11684,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-387779": {
     "fullName": "Juliano Viana Papille",
@@ -11710,7 +11710,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421538": {
     "fullName": "Kauã",
@@ -11723,7 +11723,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-399456": {
     "fullName": "Leó Nannetti",
@@ -11736,7 +11736,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-415444": {
     "fullName": "Gabriel Werneck",
@@ -11749,7 +11749,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-371495": {
     "fullName": "Da Mata",
@@ -11775,7 +11775,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421502": {
     "fullName": "Ernest Muñoz",
@@ -11827,7 +11827,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-409577": {
     "fullName": "Kaio Nóbrega",
@@ -11840,7 +11840,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-419154": {
     "fullName": "Gabriel Amancio",
@@ -11853,7 +11853,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421508": {
     "fullName": "Juan Sayago",
@@ -11866,7 +11866,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402708": {
     "fullName": "João",
@@ -11892,7 +11892,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-333936": {
     "fullName": "Lelê",
@@ -11944,7 +11944,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398663": {
     "fullName": "Kaio Borges",
@@ -11957,7 +11957,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421388": {
     "fullName": "Gorgulho",
@@ -11970,7 +11970,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-207912": {
     "fullName": "David Terans",
@@ -12009,7 +12009,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-404205": {
     "fullName": "Naarã",
@@ -12022,7 +12022,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421385": {
     "fullName": "Peter",
@@ -12035,7 +12035,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421389": {
     "fullName": "Paulo Guilherme",
@@ -12048,7 +12048,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-357484": {
     "fullName": "João Pedro Silverio Lourenco",
@@ -12061,7 +12061,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379485": {
     "fullName": "Isack Pelé",
@@ -12074,7 +12074,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421387": {
     "fullName": "Enzo",
@@ -12087,7 +12087,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-382868": {
     "fullName": "Maksym Voronov",
@@ -12100,7 +12100,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-403290": {
     "fullName": "Carlos Eduardo",
@@ -12113,7 +12113,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-272240": {
     "fullName": "Hayen Palacios",
@@ -12139,7 +12139,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417506": {
     "fullName": "Murilo Camargo",
@@ -12152,7 +12152,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-268187": {
     "fullName": "Alejandro García",
@@ -12165,7 +12165,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-382862": {
     "fullName": "Guilherme Back",
@@ -12178,7 +12178,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417348": {
     "fullName": "Lucas Marezi",
@@ -12191,7 +12191,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-418052": {
     "fullName": "Benjamín Brito",
@@ -12204,7 +12204,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-380149": {
     "fullName": "Lucas Amorim",
@@ -12217,7 +12217,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-382869": {
     "fullName": "Sorriso",
@@ -12243,7 +12243,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-287767": {
     "fullName": "Fabrício",
@@ -12256,7 +12256,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-361620": {
     "fullName": "Fernando Costa",
@@ -12295,7 +12295,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-291053": {
     "fullName": "João Neto",
@@ -12334,7 +12334,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-404204": {
     "fullName": "Luis Gustavo",
@@ -12347,7 +12347,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421627": {
     "fullName": "Chrystian Delfino",
@@ -12360,7 +12360,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421629": {
     "fullName": "Vini Krygsman",
@@ -12373,7 +12373,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417982": {
     "fullName": "Fabio",
@@ -12386,7 +12386,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400316": {
     "fullName": "Dodô",
@@ -12412,7 +12412,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-418962": {
     "fullName": "Gerald",
@@ -12425,7 +12425,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-360136": {
     "fullName": "Roger Gabriel",
@@ -12438,7 +12438,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-400322": {
     "fullName": "Pedrinho",
@@ -12451,7 +12451,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417811": {
     "fullName": "Victor Hugo",
@@ -12490,7 +12490,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-418963": {
     "fullName": "Ryan Nascimento",
@@ -12503,7 +12503,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-377787": {
     "fullName": "Éberth",
@@ -12516,7 +12516,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-349559": {
     "fullName": "Geovane Santana Meurer",
@@ -12542,7 +12542,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417362": {
     "fullName": "Miguel Silva",
@@ -12555,7 +12555,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-380459": {
     "fullName": "Felipe Preis",
@@ -12568,7 +12568,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-358242": {
     "fullName": "Matheus Souza",
@@ -12594,7 +12594,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-386050": {
     "fullName": "Igão",
@@ -12607,7 +12607,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421413": {
     "fullName": "Felipe Oliveira",
@@ -12620,7 +12620,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-371433": {
     "fullName": "Matheus Ferreira",
@@ -12633,7 +12633,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421412": {
     "fullName": "Robert William",
@@ -12646,7 +12646,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-380969": {
     "fullName": "Juan Potes",
@@ -12659,7 +12659,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-383041": {
     "fullName": "Paulo Sérgio",
@@ -12672,7 +12672,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421415": {
     "fullName": "Brenno",
@@ -12685,7 +12685,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398930": {
     "fullName": "Kaio",
@@ -12698,7 +12698,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-318189": {
     "fullName": "Rômulo",
@@ -12750,7 +12750,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417567": {
     "fullName": "Luís Gustavo",
@@ -12763,7 +12763,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379501": {
     "fullName": "Igor Toledo",
@@ -12789,7 +12789,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-383035": {
     "fullName": "Lucas Louback",
@@ -12815,7 +12815,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417574": {
     "fullName": "Murillo Fernandes",
@@ -12828,7 +12828,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421540": {
     "fullName": "Riquelme Henrique",
@@ -12841,7 +12841,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421542": {
     "fullName": "João Teixeira",
@@ -12854,7 +12854,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-284998": {
     "fullName": "Matheus Donelli",
@@ -12880,7 +12880,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421612": {
     "fullName": "Gustavo Milani",
@@ -12893,7 +12893,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379516": {
     "fullName": "Guilherme Pellegrin Almeida",
@@ -12906,7 +12906,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421614": {
     "fullName": "Caua Ribeiro",
@@ -12932,7 +12932,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421619": {
     "fullName": "João Vitor",
@@ -12945,7 +12945,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379848": {
     "fullName": "Luiz Eduardo",
@@ -12971,7 +12971,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421613": {
     "fullName": "Pedro Thomas",
@@ -12984,7 +12984,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421615": {
     "fullName": "Guilherme Caraguá",
@@ -12997,7 +12997,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421616": {
     "fullName": "Guilherme Pires",
@@ -13023,7 +13023,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421609": {
     "fullName": "Christian Santos",
@@ -13036,7 +13036,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421617": {
     "fullName": "Kayque",
@@ -13049,7 +13049,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-341413": {
     "fullName": "Pedro Henrique Franklim Martins",
@@ -13075,7 +13075,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417437": {
     "fullName": "Kaiquy Luiz",
@@ -13101,7 +13101,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-383088": {
     "fullName": "Alessandro",
@@ -13114,7 +13114,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421402": {
     "fullName": "Eduardo Pape",
@@ -13127,7 +13127,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421403": {
     "fullName": "André Balbino",
@@ -13140,7 +13140,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-374514": {
     "fullName": "Ruan Silva Fonseca",
@@ -13166,7 +13166,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421404": {
     "fullName": "Danilo Gimenes",
@@ -13179,7 +13179,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421407": {
     "fullName": "Pablo",
@@ -13348,7 +13348,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-419116": {
     "fullName": "Guilherme Inácio",
@@ -13361,7 +13361,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-131954": {
     "fullName": "Nicolas Celis",
@@ -13374,7 +13374,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-286694": {
     "fullName": "Enrique Saverio",
@@ -13387,7 +13387,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-405566": {
     "fullName": "Lucas Lohan",
@@ -13400,7 +13400,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402654": {
     "fullName": "Kauan Vitor",
@@ -13426,7 +13426,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421951": {
     "fullName": "Ruan Gabriel",
@@ -13491,7 +13491,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-390968": {
     "fullName": "Marcelo Tórrez",
@@ -13504,7 +13504,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-374817": {
     "fullName": "Nicola Profeta",
@@ -13517,7 +13517,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-413770": {
     "fullName": "Vinícius Rocha",
@@ -13530,7 +13530,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421476": {
     "fullName": "Kauan Barreto",
@@ -13543,7 +13543,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421477": {
     "fullName": "Kenay",
@@ -13569,7 +13569,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-380360": {
     "fullName": "João Victor Dos Santos Alves",
@@ -13582,7 +13582,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-399724": {
     "fullName": "Kaio Ganga",
@@ -13595,7 +13595,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421474": {
     "fullName": "David Nogueira",
@@ -13608,7 +13608,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421475": {
     "fullName": "Gabriel Follmer",
@@ -13621,7 +13621,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-315681": {
     "fullName": "Adriel",
@@ -13647,7 +13647,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421523": {
     "fullName": "Vagner",
@@ -13660,7 +13660,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421524": {
     "fullName": "Danillo",
@@ -13673,7 +13673,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421527": {
     "fullName": "Harlley",
@@ -13686,7 +13686,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421528": {
     "fullName": "Artur Junior",
@@ -13712,7 +13712,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421531": {
     "fullName": "Adrielson",
@@ -13725,7 +13725,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402657": {
     "fullName": "Arnaldo",
@@ -13751,7 +13751,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421525": {
     "fullName": "Benjamin",
@@ -13764,7 +13764,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421530": {
     "fullName": "Fellipe Magalhães",
@@ -13777,7 +13777,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421401": {
     "fullName": "Marcão",
@@ -13790,7 +13790,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-301860": {
     "fullName": "Riquelme",
@@ -13803,7 +13803,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398510": {
     "fullName": "Alison",
@@ -13816,7 +13816,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398524": {
     "fullName": "Melim",
@@ -13829,7 +13829,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402621": {
     "fullName": "Breno Vereza",
@@ -13842,7 +13842,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421394": {
     "fullName": "Wanyson Nogueira",
@@ -13855,7 +13855,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421395": {
     "fullName": "Breno Sales",
@@ -13868,7 +13868,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421396": {
     "fullName": "Gustavo Guimarães",
@@ -13881,7 +13881,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421398": {
     "fullName": "Lucca Guima",
@@ -13894,7 +13894,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421399": {
     "fullName": "Léo Félix",
@@ -13907,7 +13907,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421400": {
     "fullName": "Samuel de Jesus",
@@ -13920,7 +13920,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402639": {
     "fullName": "Anderson Felix",
@@ -13933,7 +13933,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-407363": {
     "fullName": "Diego Minete",
@@ -13946,7 +13946,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417750": {
     "fullName": "Alex Bruno",
@@ -13959,7 +13959,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421397": {
     "fullName": "Luiz Lócio",
@@ -13972,7 +13972,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3096158": {
     "fullName": "Kerlon Ormerode Brito Da Cruz",
@@ -14024,7 +14024,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421445": {
     "fullName": "Giovanni Pacheco",
@@ -14050,7 +14050,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421444": {
     "fullName": "Felipe Pereira dos",
@@ -14063,7 +14063,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421446": {
     "fullName": "Glaucon",
@@ -14401,7 +14401,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-422535": {
     "fullName": "Richard Wendel",
@@ -14414,7 +14414,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-398659": {
     "fullName": "Davi Melo",
@@ -14440,7 +14440,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3122297": {
     "fullName": "Juan Isaza Osorio",
@@ -14466,7 +14466,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-106507": {
     "fullName": "Luiz Da Silva",
@@ -14479,7 +14479,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417895": {
     "fullName": "João Vitor",
@@ -14492,7 +14492,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-386253": {
     "fullName": "Diego Reyes",
@@ -14505,7 +14505,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3126267": {
     "fullName": "Isaac Gomes",
@@ -14518,7 +14518,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-336369": {
     "fullName": "Jhonny Cardinoti Pedro",
@@ -14531,7 +14531,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3128428": {
     "fullName": "Daniel Troiano",
@@ -14544,7 +14544,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3126195": {
     "fullName": "João Gabriel Montes Madeira",
@@ -14557,7 +14557,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-421625": {
     "fullName": "Edgar González",
@@ -14570,7 +14570,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-422532": {
     "fullName": "Samuel Almeida",
@@ -14583,7 +14583,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3126206": {
     "fullName": "Ronaldo Gabriel",
@@ -14596,7 +14596,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-415464": {
     "fullName": "Guilherme Amorim",
@@ -14609,7 +14609,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3126748": {
     "fullName": "Lucca Caramico",
@@ -14622,7 +14622,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3126749": {
     "fullName": "Léonardo Rodrigues Silva",
@@ -14635,7 +14635,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379363": {
     "fullName": "Euder",
@@ -14648,7 +14648,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-401116": {
     "fullName": "Nicolas Azambuja",
@@ -14661,7 +14661,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-3138214": {
     "fullName": "Hiago Fernandes Da Costa",
@@ -14674,7 +14674,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-402955": {
     "fullName": "Léo Jance",
@@ -14687,7 +14687,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-353751": {
     "fullName": "Stiven Jimenez",
@@ -14700,7 +14700,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-417618": {
     "fullName": "Alemão",
@@ -14713,7 +14713,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-272847": {
     "fullName": "Gabriel Fuentes",
@@ -14726,7 +14726,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-381286": {
     "fullName": "Alexandre Cesar",
@@ -14739,7 +14739,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-384024": {
     "fullName": "Guilherme Aquino",
@@ -14752,7 +14752,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-379739": {
     "fullName": "Kauan Lindes",
@@ -14778,7 +14778,7 @@
     "apps": 0,
     "goals": 0,
     "debut": null,
-    "active": true
+    "active": false
   },
   "p-espn-165172": {
     "fullName": "Jonathan Palacios",
