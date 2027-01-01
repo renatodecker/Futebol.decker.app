@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:00:18.741Z",
+  "updatedAt": "2027-01-01T17:09:52.074Z",
   "table": [
     {
       "pos": 1,
@@ -12,13 +12,7 @@
       "gf": 76,
       "ga": 33,
       "gd": 43,
-      "form": [
-        "W",
-        "W",
-        "D",
-        "D",
-        "D"
-      ],
+      "form": [],
       "zone": "libertadores"
     },
     {
@@ -32,13 +26,7 @@
       "gf": 65,
       "ga": 30,
       "gd": 35,
-      "form": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "D"
-      ],
+      "form": [],
       "zone": "libertadores"
     },
     {
@@ -52,13 +40,7 @@
       "gf": 63,
       "ga": 52,
       "gd": 11,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "form": [],
       "zone": "libertadores"
     },
     {
@@ -72,13 +54,7 @@
       "gf": 58,
       "ga": 45,
       "gd": 13,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
+      "form": [],
       "zone": "libertadores"
     },
     {
@@ -92,13 +68,7 @@
       "gf": 54,
       "ga": 48,
       "gd": 6,
-      "form": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "W"
-      ],
+      "form": [],
       "zone": "libertadores-pre"
     },
     {
@@ -112,13 +82,7 @@
       "gf": 57,
       "ga": 51,
       "gd": 6,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "D"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -132,13 +96,7 @@
       "gf": 58,
       "ga": 53,
       "gd": 5,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -152,13 +110,7 @@
       "gf": 48,
       "ga": 43,
       "gd": 5,
-      "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -172,13 +124,7 @@
       "gf": 52,
       "ga": 52,
       "gd": 0,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -192,13 +138,7 @@
       "gf": 46,
       "ga": 45,
       "gd": 1,
-      "form": [
-        "L",
-        "D",
-        "D",
-        "L",
-        "L"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -212,13 +152,7 @@
       "gf": 44,
       "ga": 43,
       "gd": 1,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "W",
-        "D"
-      ],
+      "form": [],
       "zone": "sulamericana"
     },
     {
@@ -232,13 +166,7 @@
       "gf": 47,
       "ga": 44,
       "gd": 3,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "W",
-        "W"
-      ],
+      "form": [],
       "zone": null
     },
     {
@@ -252,13 +180,7 @@
       "gf": 44,
       "ga": 55,
       "gd": -11,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "D",
-        "D"
-      ],
+      "form": [],
       "zone": null
     },
     {
@@ -272,13 +194,7 @@
       "gf": 44,
       "ga": 60,
       "gd": -16,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
+      "form": [],
       "zone": null
     },
     {
@@ -292,13 +208,7 @@
       "gf": 42,
       "ga": 50,
       "gd": -8,
-      "form": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
+      "form": [],
       "zone": null
     },
     {
@@ -312,13 +222,7 @@
       "gf": 42,
       "ga": 50,
       "gd": -8,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
+      "form": [],
       "zone": null
     },
     {
@@ -332,13 +236,7 @@
       "gf": 48,
       "ga": 64,
       "gd": -16,
-      "form": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
+      "form": [],
       "zone": "rebaixamento"
     },
     {
@@ -352,13 +250,7 @@
       "gf": 44,
       "ga": 52,
       "gd": -8,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
+      "form": [],
       "zone": "rebaixamento"
     },
     {
@@ -372,13 +264,7 @@
       "gf": 42,
       "ga": 67,
       "gd": -25,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
+      "form": [],
       "zone": "rebaixamento"
     },
     {
@@ -392,13 +278,7 @@
       "gf": 37,
       "ga": 74,
       "gd": -37,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "D"
-      ],
+      "form": [],
       "zone": "rebaixamento"
     }
   ],
